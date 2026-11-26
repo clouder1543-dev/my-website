@@ -1,0 +1,13 @@
+﻿target/
+*.class
+.env
+.env.*
+*.env
+*.env.bat
+smtp.env.bat
+email.env.bat
+mysql.env.bat
+twilio.env.bat
+.idea/
+.vscode/
+*.log

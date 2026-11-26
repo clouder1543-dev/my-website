@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Sarayu Hospital provides compassionate, reliable healthcare for every stage of life. Explore our services and request an appointment.">
+    <title>The Sarayu Hospital | Compassionate Care</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header class="top-header">
+<div class="brand-logo">
+    <img src="logo.jpeg" alt="Hospital Logo">
+  </div>
+<div class="logo">THE SARAYU <span>HOSPITAL</span></div>
+
+<div class="info">
+
+<div class="info-box">
+<i class="fa-solid fa-phone"></i>
+<div>
+<h4>EMERGENCY</h4>
+<p>7525976888,6393221298</p>
+</div>
+</div>
+
+<div class="info-box">
+<i class="fa-regular fa-clock"></i>
+<div>
+<h4>WORK HOUR</h4>
+<p>09:00 - 20:00 Everyday</p>
+</div>
+</div>
+
+<div class="info-box">
+<i class="fa-solid fa-location-dot"></i>
+<div>
+<h4>LOCATION</h4>
+<p>Dharmupur,Ram Janki Marg,Dubauliya Bazar ,Basti</p>
+</div>
+</div>
+
+<div class="info-box">
+<i class="fa-solid fa-envelope"></i>
+<div>
+<h4>EMAIL</h4>
+<p>thesarayuhospital@gmail.com</p>
+</div>
+</div>
+
+</div>
+
+</header>
+
+<nav id="mainNav">
+
+<a class="dashboard-brand" href="#managementDashboard" aria-label="Sarayu Hospital dashboard">
+  <img src="logo.jpeg" alt="">
+  <span><strong>SARAYU</strong><small>HOSPITAL SYSTEM</small></span>
+</a>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#doctors">Our Doctors</a></li>
+<li id="managementNavItem" hidden><a id="managementNavLink" href="#managementDashboard">Management</a></li>
+<li><a href="#news">Health Updates</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="nav-right">
+<button class="search-toggle" type="button" aria-label="Open search">
+  <i class="fa-solid fa-magnifying-glass"></i>
+</button>
+<a href="#appointment" class="btn">Appointment</a>
+<div class="user-panel">
+  <span id="userBadge">Guest</span>
+  <span id="roleTag" class="role-tag">Not signed in</span>
+  <button id="logoutBtn" class="logout-btn" type="button">Logout</button>
+</div>
+</div>
+
+</nav>
+
+<div class="search-bar" id="searchBar" aria-expanded="false">
+  <form class="search-form" action="#" method="get">
+    <input type="search" name="q" placeholder="Search here..." aria-label="Search" />
+    <button type="submit">Search</button>
+  </form>
+  <p id="searchStatus" class="search-status" aria-live="polite"></p>
+</div>
+
+<section id="home" class="hero">
+<div class="hero-content">
+<p class="hero-eyebrow"><span></span> COMPASSIONATE CARE. EVERY DAY.</p>
+<h1 id="heroHeading">Your health,
+our priority.</h1>
+<p class="hero-description" id="heroDescription">Expert doctors, thoughtful care, and modern facilities — here for you and your family at every step.</p>
+<div class="hero-actions">
+  <a href="#appointment" class="service-btn">Book an appointment <i class="fa-solid fa-arrow-right"></i></a>
+  <a href="#services" class="hero-secondary-link">Explore our services</a>
+</div>
+<div class="hero-assurance">
+  <span><i class="fa-solid fa-circle-check"></i> Experienced care team</span>
+  <span><i class="fa-solid fa-clock"></i> Here when you need us</span>
+</div>
+</div>
+</section>
+
+
+
+<section class="cards">
+
+<div class="card card1" data-target="#appointment" tabindex="0" role="button" aria-label="Book appointment">
+<h3>Book Appointment</h3>
+<i class="fa-regular fa-calendar-days"></i>
+</div>
+
+<div class="card card2" data-target="#doctors" tabindex="0" role="button" aria-label="Find doctor">
+<h3>Find Doctor</h3>
+<i class="fa-solid fa-user-doctor"></i>
+</div>
+
+<div class="card card3" data-target="#contact" tabindex="0" role="button" aria-label="Get consultation">
+<h3>Get Consultation</h3>
+<i class="fa-solid fa-money-bill-wave"></i>
+</div>
+
+</section>
+
+<section id="about" class="welcome">
+<h5>WELCOME TO THE SARAYU HOSPITAL</h5>
+<h2>Expert care, centered around you</h2>
+<p>
+From routine checkups to advanced treatments, our healthcare team is committed
+to providing safe, effective, and patient-centered care around the clock.
+</p>
+<a href="#about" class="learn" id="learnMoreBtn" aria-expanded="false">Learn More →</a>
+</section>
+
+<section id="aboutDetails" class="about-details" aria-live="polite">
+  <div class="about-content">
+    <span class="about-badge">About Us</span>
+    <h2>About The Sarayu Hospital</h2>
+    <p>
+      The Sarayu Hospital is a trusted healthcare center dedicated to delivering compassionate,
+      modern, and patient-focused medical services. We combine skilled doctors, advanced technology,
+      and a caring team to provide complete treatment for families and individuals.
+    </p>
+    <p>
+      Our hospital is committed to excellence in emergency care, regular checkups, specialized treatment,
+      and preventive healthcare. With a strong focus on safety, dignity, and recovery, we aim to create
+      a healthier future for every patient who walks through our doors.
+    </p>
+    <ul>
+      <li>24/7 emergency and critical care support</li>
+      <li>Experienced doctors and skilled medical staff</li>
+      <li>Advanced diagnosis and modern treatment facilities</li>
+      <li>Comfortable, patient-friendly environment</li>
+    </ul>
+  </div>
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80" alt="Sarayu Hospital care team">
+  </div>
+</section>
+
+<section class="team">
+<img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=1200&q=80" alt="Medical team">
+</section>
+
+<section class="professional">
+
+<div class="sidebar" role="group" aria-label="Doctor information">
+<button type="button" class="professional-tab active" data-sentence="overview" aria-pressed="true">Overview</button>
+<button type="button" class="professional-tab" data-sentence="qualification" aria-pressed="false">Qualification</button>
+<button type="button" class="professional-tab" data-sentence="experience" aria-pressed="false">Experience</button>
+</div>
+
+<div class="prof-content">
+<h2>Professional Doctors</h2>
+<p id="professionalSentence" aria-live="polite">
+We provide high-quality medical services with experienced doctors, advanced medical equipment, and 24×7 emergency care to ensure the best treatment for our patients.
+</p>
+
+<ul>
+<li>24 Hours Emergency</li>
+<li>Qualified Doctors</li>
+<li>Advanced Equipment</li>
+<li>Affordable Treatment</li>
+</ul>
+</div>
+
+<div class="prof-image">
+<img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=900&q=80" alt="Doctor">
+</div>
+
+</section>
+
+<script>
+  const professionalSentences = {
+    overview: 'Our doctors work together to provide compassionate, patient-centered care across a range of medical specialties.',
+    qualification: 'Our medical team includes qualified doctors and trained healthcare professionals dedicated to safe, evidence-based care.',
+    experience: 'Our care team brings experience across emergency support, diagnosis, treatment, and ongoing patient care.'
+  };
+
+  const professionalSentence = document.getElementById('professionalSentence');
+  document.querySelectorAll('.professional-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      professionalSentence.textContent = professionalSentences[tab.dataset.sentence];
+      document.querySelectorAll('.professional-tab').forEach((item) => {
+        const isActive = item === tab;
+        item.classList.toggle('active', isActive);
+        item.setAttribute('aria-pressed', String(isActive));
+      });
+    });
+  });
+</script>
+
+<section id="services" class="special">
+
+<h5>ALWAYS CARING</h5>
+<h2>Our Specialities</h2>
+
+<div id="specialtyGrid" class="special-grid"></div>
+
+<article id="specialtyProfile" class="specialty-profile" aria-live="polite" hidden>
+  <div class="specialty-profile-content">
+    <p class="specialty-profile-eyebrow">SPECIALTY &amp; CARE TEAM</p>
+    <h3 id="specialtyTitle"></h3>
+    <p id="specialtyDescription"></p>
+    <div class="specialty-doctor">
+      <h4 id="specialtyDoctor"></h4>
+      <p><strong>Qualification guidance:</strong> <span id="specialtyQualification"></span></p>
+    </div>
+    <button id="closeSpecialtyProfile" class="specialty-close" type="button">Close details</button>
+  </div>
+</article>
+
+</section>
+
+<section id="appointment" class="appointment">
+
+<div class="left">
+<p class="section-eyebrow">YOUR NEXT STEP TO BETTER HEALTH</p>
+<h2>Let’s get you the care you need.</h2>
+<p>Send us your preferred appointment time and our team will be in touch.</p>
+</div>
+
+<form id="appointmentForm" class="right" action="#" method="post">
+<input type="text" name="name" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="tel" name="mobile" placeholder="Mobile Number" required>
+<select id="appointmentDoctor" name="doctorId" required>
+  <option value="">Select doctor</option>
+</select>
+<input type="text" name="illness" placeholder="Illness / reason for visit" required>
+<p id="appointmentDoctorFee" class="doctor-fee-summary">Choose a doctor to view consultation fee.</p>
+<img id="appointmentDoctorPhoto" class="appointment-doctor-photo" alt="Selected doctor portrait" hidden>
+<small>Your request must be approved by the hospital. After approval, payment options will be sent to this email address.</small>
+<input type="date" name="date" required>
+<input type="time" name="time" required>
+<textarea name="message" placeholder="Message"></textarea>
+<button type="submit">Submit</button>
+<p id="appointmentStatus" class="form-status" aria-live="polite"></p>
+</form>
+
+</section>
+
+<section id="managementDashboard" class="management-dashboard" hidden>
+  <div class="workspace-topbar">
+    <div>
+      <span class="workspace-kicker">HOSPITAL MANAGEMENT SYSTEM</span>
+      <p>Management workspace</p>
+    </div>
+    <div class="workspace-topbar-actions">
+      <span class="workspace-live"><span></span> Operations workspace</span>
+      <div id="workspaceAccountSlot"></div>
+    </div>
+  </div>
+  <div class="management-heading">
+    <div>
+      <p class="section-eyebrow">HOSPITAL OPERATIONS</p>
+      <h2 id="managementTitle">Management Dashboard</h2>
+      <p id="managementIntro">Daily patients, appointments, and recorded payments.</p>
+    </div>
+    <label id="managementDateLabel" for="managementDate">Report date
+      <input type="date" id="managementDate">
+    </label>
+  </div>
+  <p id="managementMessage" class="form-status" role="status"></p>
+  <article class="billing-panel" id="billingPanel" hidden>
+    <h3>Patient and Pharmacy Billing</h3>
+    <p>Create a service or itemized pharmacy bill, record money received, and collect any balance later.</p>
+    <form id="billingForm" class="billing-form">
+      <label>Patient name
+        <input type="text" name="patientName" maxlength="120" required>
+      </label>
+      <label>Patient ID or contact (optional)
+        <input type="text" name="patientReference" maxlength="64">
+      </label>
+      <label>Bill type
+        <select name="billType" id="billingType" required>
+          <option value="service">Consultation / hospital service</option>
+          <option value="pharmacy">Pharmacy</option>
+        </select>
+      </label>
+      <label>Bill date
+        <input type="date" name="date" id="billingDate" required>
+      </label>
+      <div class="billing-items-heading">
+        <strong id="billingItemsTitle">Service / charge</strong>
+        <button type="button" id="addBillingItem" class="billing-secondary-button" hidden>Add medicine</button>
+      </div>
+      <div id="billingItems" class="billing-items"></div>
+      <label>Bill total
+        <input type="text" id="billingTotal" value="₹0.00" readonly>
+      </label>
+      <label>Amount received now (INR)
+        <input type="number" name="amountReceived" min="0" step="0.01" value="0" required>
+      </label>
+      <label>Payment method
+        <select name="method">
+          <option value="cash">Cash</option>
+          <option value="upi">UPI</option>
+          <option value="card">Card</option>
+          <option value="bank transfer">Bank transfer</option>
+        </select>
+      </label>
+      <button type="submit" class="billing-submit">Save bill</button>
+    </form>
+    <p id="billingMessage" class="form-status" role="status"></p>
+    <h4>Recent bills</h4>
+    <div id="billingRecords" class="billing-records" aria-live="polite"></div>
+  </article>
+  <div id="adminManagementContent">
+  <div id="adminOverviewContent">
+  <section id="dashboardOverview" class="dashboard-overview">
+    <p class="section-eyebrow">OVERVIEW</p>
+    <h3>Today at a glance</h3>
+  </section>
+  <div class="management-kpis" aria-live="polite">
+    <article><span>Appointments</span><strong id="managementAppointmentCount">—</strong></article>
+    <article><span>Completed patient visits</span><strong id="managementPatientCount">—</strong></article>
+    <article><span>Payments received</span><strong id="managementRevenue">—</strong></article>
+  </div>
+  <div class="management-charts">
+    <article class="management-chart">
+      <h3>Patient visits · last 7 days</h3>
+      <div id="patientTrendChart" class="management-trend" role="img" aria-label="Daily completed patient visits"></div>
+    </article>
+    <article class="management-chart">
+      <h3>Payments received · last 7 days</h3>
+      <div id="revenueTrendChart" class="management-trend" role="img" aria-label="Daily recorded payments"></div>
+    </article>
+  </div>
+  <article class="management-workflow">
+    <h3>Patient and payment workflow</h3>
+    <div id="managementWorkflow" class="workflow-steps" aria-live="polite"></div>
+    <p>Revenue includes money actually received through billing. Outstanding balances are not counted.</p>
+  </article>
+  </div>
+  <article class="management-appointments" id="appointmentsPanel" hidden>
+    <h3>Appointments for selected date</h3>
+    <div id="managementAppointments" class="management-appointment-list" aria-live="polite"></div>
+  </article>
+  <section id="siteContentPanel" class="site-content-panel" hidden>
+    <p class="section-eyebrow">PUBLIC WEBSITE</p>
+    <h3>Manage website content</h3>
+    <p>Changes are saved to the hospital website and remain available after a server restart.</p>
+    <p id="siteContentMessage" class="form-status" role="status"></p>
+
+    <article class="site-content-editor">
+      <h4>Homepage hero</h4>
+      <form id="heroContentForm" class="site-content-form">
+        <label>Headline
+          <textarea name="heading" maxlength="160" rows="2" required>Your health,
+our priority.</textarea>
+        </label>
+        <label>Description
+          <textarea name="description" maxlength="500" rows="3" required>Expert doctors, thoughtful care, and modern facilities — here for you and your family at every step.</textarea>
+        </label>
+        <label>Background image (PNG, JPEG or GIF, up to 5 MB)
+          <input type="file" name="image" accept="image/png,image/jpeg,image/gif">
+        </label>
+        <img id="heroImagePreview" class="site-content-preview hero-content-preview" alt="Current homepage background">
+        <button type="submit" class="billing-submit">Save homepage</button>
+      </form>
+    </article>
+
+    <article class="site-content-editor">
+      <h4>Appointment payment receiving details</h4>
+      <p>These details are shown publicly to patients who choose UPI or bank transfer. Verify them before saving.</p>
+      <form id="paymentAccountForm" class="site-content-form">
+        <label>Beneficiary/account name
+          <input type="text" name="accountName" maxlength="120">
+        </label>
+        <label>UPI ID
+          <input type="text" name="upiId" maxlength="120" value="9569865344@ibl">
+        </label>
+        <label>Bank name
+          <input type="text" name="bankName" maxlength="120">
+        </label>
+        <label>Bank account number
+          <input type="text" name="bankAccount" maxlength="34" inputmode="numeric">
+        </label>
+        <label>IFSC code
+          <input type="text" name="ifsc" maxlength="11" autocapitalize="characters">
+        </label>
+        <button type="submit" class="billing-submit">Save payment details</button>
+      </form>
+    </article>
+
+    <article class="site-content-editor">
+      <h4>Specialities</h4>
+      <form id="addSpecialtyForm" class="site-content-form">
+        <label>Speciality name
+          <input type="text" name="title" maxlength="100" required>
+        </label>
+        <label>Description (optional)
+          <textarea name="description" maxlength="1000" rows="2"></textarea>
+        </label>
+        <button type="submit" class="billing-submit">Add speciality</button>
+      </form>
+      <div id="specialtyContentList" class="site-content-list"></div>
+    </article>
+
+    <article class="site-content-editor">
+      <h4>Latest news</h4>
+      <form id="addNewsForm" class="site-content-form">
+        <label>News title
+          <input type="text" name="title" maxlength="160" required>
+        </label>
+        <label>News image
+          <input type="file" name="image" accept="image/png,image/jpeg,image/gif" required>
+        </label>
+        <button type="submit" class="billing-submit">Add news</button>
+      </form>
+      <div id="newsContentList" class="site-content-list"></div>
+    </article>
+  </section>
+  </div>
+</section>
+
+<section class="patient-records" id="patientRecords">
+  <div class="records-header">
+    <h2>Patient Appointment Records</h2>
+    <div class="records-actions">
+      <span id="recordsRole" class="records-role">Your role view</span>
+      <button id="toggleRecordsBtn" type="button" class="records-toggle">Show Records</button>
+    </div>
+  </div>
+  <div id="appointmentRecords" class="records-list hidden" aria-live="polite"></div>
+</section>
+
+<section id="doctors" class="doctors" hidden>
+
+<div class="dashboard-section-heading">
+  <div>
+    <p class="section-eyebrow">CLINICAL TEAM</p>
+    <h2>Doctor directory &amp; availability</h2>
+  </div>
+  <span class="workspace-live"><span></span> Team workspace</span>
+</div>
+
+<div class="doctor-availability">
+  <label for="doctorAvailabilityDate">Check doctors for a date</label>
+  <input type="date" id="doctorAvailabilityDate">
+  <p id="availableDoctorCount" class="availability-count" aria-live="polite">Loading doctor availability...</p>
+</div>
+
+<div id="doctorRoster" class="doctor-grid" aria-live="polite"></div>
+<p id="doctorRosterMessage" class="form-status" role="status"></p>
+
+<section id="doctorAdminPanel" class="doctor-admin-panel" hidden>
+  <div id="administratorAccountsPanel">
+  <h3>Staff &amp; Doctor Approval Requests</h3>
+  <p>Review staff and doctor registrations before allowing them to sign in.</p>
+  <button type="button" id="refreshPendingRegistrations">Refresh requests</button>
+  <div id="pendingRegistrationList" class="admin-account-list" aria-live="polite"></div>
+  <p id="pendingRegistrationMessage" class="form-status" role="status"></p>
+  <h3>Staff &amp; Doctor Login Access</h3>
+  <p>Deactivate accounts when staff or doctors leave. Their records remain available; deactivation also signs them out.</p>
+  <button type="button" id="refreshStaffDoctorAccounts">Refresh accounts</button>
+  <div id="staffDoctorAccountList" class="admin-account-list" aria-live="polite"></div>
+  <p id="staffDoctorAccountMessage" class="form-status" role="status"></p>
+  <h3>Administrator accounts</h3>
+  <h4>Create Administrator Account</h4>
+  <form id="addAdminForm" class="doctor-admin-form">
+    <label>
+      Administrator name
+      <input type="text" name="name" maxlength="100" required>
+    </label>
+    <label>
+      Email
+      <input type="email" name="email" maxlength="254" required>
+    </label>
+    <label>
+      Password (at least 6 characters)
+      <input type="password" name="password" minlength="6" required>
+    </label>
+    <button type="submit">Create Administrator</button>
+  </form>
+  <p id="addAdminMessage" class="form-status" role="status"></p>
+  <h4>Administrator Accounts</h4>
+  <div id="adminAccountList" class="admin-account-list" aria-live="polite"></div>
+  <p id="adminAccountMessage" class="form-status" role="status"></p>
+  </div>
+  <div id="doctorControlsPanel">
+  <h3>Manage Doctors</h3>
+  <form id="addDoctorForm" class="doctor-admin-form">
+    <label>
+      Doctor name
+      <input type="text" name="name" maxlength="100" required>
+    </label>
+    <label>
+      Specialty
+      <input type="text" name="specialty" maxlength="100" required>
+    </label>
+    <label>
+      Consultation fee (INR)
+      <input type="number" name="consultationFee" min="0" step="0.01" value="350" required>
+    </label>
+    <label>
+      Doctor photo
+      <input type="file" name="doctorPhoto" accept="image/png,image/jpeg,image/gif" required>
+    </label>
+    <button type="submit">Add Doctor</button>
+  </form>
+  <p id="doctorAdminMessage" class="form-status" role="status"></p>
+  <h4>Mark attendance for the selected date</h4>
+  <div id="doctorAdminList" class="doctor-admin-list"></div>
+  </div>
+</section>
+
+</section>
+
+<section id="news" class="news">
+
+<h2>Latest News</h2>
+
+<div id="newsGrid" class="news-grid"></div>
+<p id="siteContentLoadMessage" class="form-status" role="status" hidden></p>
+
+</section>
+
+<script>
+  const DOCTOR_API_BASE_URL = window.location.origin;
+  const savedUser = JSON.parse(localStorage.getItem('hospitalUser') || 'null');
+  const isWorkspaceUser = ['admin', 'staff'].includes(savedUser?.role);
+  const publicNavigationMarkup = document.querySelector('#mainNav > ul').innerHTML;
+
+  if (!savedUser) {
+    window.location.href = 'login.html';
+  }
+
+  const userBadge = document.getElementById('userBadge');
+  const roleTag = document.getElementById('roleTag');
+  const logoutBtn = document.getElementById('logoutBtn');
+  const roleNames = {
+    admin: 'Admin',
+    staff: 'Staff',
+    doctor: 'Doctor',
+    patient: 'Patient'
+  };
+
+  if (userBadge && savedUser) {
+    userBadge.textContent = savedUser.name;
+    roleTag.textContent = roleNames[savedUser.role] || 'User';
+  }
+  if (isWorkspaceUser) {
+    document.body.classList.add('dashboard-mode', `${savedUser.role}-dashboard`);
+  }
+
+  if (logoutBtn) {
+    logoutBtn.addEventListener('click', () => {
+      localStorage.removeItem('hospitalUser');
+      window.location.href = 'login.html';
+    });
+  }
+
+  const searchToggle = document.querySelector('.search-toggle');
+  const searchBar = document.getElementById('searchBar');
+  const searchInput = document.querySelector('.search-form input');
+  const searchForm = document.querySelector('.search-form');
+  const searchStatus = document.getElementById('searchStatus');
+  const appointmentForm = document.getElementById('appointmentForm');
+  const appointmentStatus = document.getElementById('appointmentStatus');
+  const appointmentDoctorSelect = document.getElementById('appointmentDoctor');
+  const appointmentDoctorFee = document.getElementById('appointmentDoctorFee');
+  const appointmentDoctorPhoto = document.getElementById('appointmentDoctorPhoto');
+  const appointmentDate = appointmentForm?.querySelector('input[name="date"]');
+  const appointmentDoctors = [];
+  const appointmentRecords = document.getElementById('appointmentRecords');
+  const recordsRole = document.getElementById('recordsRole');
+  const patientRecords = document.getElementById('patientRecords');
+  const toggleRecordsBtn = document.getElementById('toggleRecordsBtn');
+
+  function readAppointments() {
+    try {
+      const stored = JSON.parse(localStorage.getItem('hospitalAppointments') || '[]');
+      const valid = stored.filter((item) => {
+        if (!item || item.source !== 'patient-appointment') {
+          return false;
+        }
+
+        const hasRequiredFields = item.name && item.email && item.date && item.time;
+        if (!hasRequiredFields) {
+          return false;
+        }
+
+        return true;
+      });
+
+      if (valid.length !== stored.length) {
+        localStorage.setItem('hospitalAppointments', JSON.stringify(valid));
+      }
+
+      return valid;
+    } catch {
+      return [];
+    }
+  }
+
+  function writeAppointments(data) {
+    localStorage.setItem('hospitalAppointments', JSON.stringify(data));
+  }
+
+  function getVisibleAppointments(records, role) {
+    if (role === 'admin') {
+      return records;
+    }
+
+    if (role === 'staff') {
+      return records.filter((item) => item.role === 'staff' || item.role === 'admin' || item.role === 'all' || item.source === 'patient-appointment');
+    }
+
+    if (role === 'doctor') {
+      return records.filter((item) => item.role === 'doctor' || item.role === 'admin' || item.role === 'all' || item.source === 'patient-appointment');
+    }
+
+    return [];
+  }
+
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, (character) => ({
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    })[character]);
+  }
+
+  const siteContentPanel = document.getElementById('siteContentPanel');
+  const siteContentMessage = document.getElementById('siteContentMessage');
+  const siteContentLoadMessage = document.getElementById('siteContentLoadMessage');
+  const heroContentForm = document.getElementById('heroContentForm');
+  const paymentAccountForm = document.getElementById('paymentAccountForm');
+  const addSpecialtyForm = document.getElementById('addSpecialtyForm');
+  const addNewsForm = document.getElementById('addNewsForm');
+  const specialtyContentList = document.getElementById('specialtyContentList');
+  const newsContentList = document.getElementById('newsContentList');
+  const heroImagePreview = document.getElementById('heroImagePreview');
+  const specialtyGrid = document.getElementById('specialtyGrid');
+  const specialtyProfile = document.getElementById('specialtyProfile');
+  const specialtyTitle = document.getElementById('specialtyTitle');
+  const specialtyDescription = document.getElementById('specialtyDescription');
+  const specialtyDoctor = document.getElementById('specialtyDoctor');
+  const specialtyQualification = document.getElementById('specialtyQualification');
+  const newsGrid = document.getElementById('newsGrid');
+  let siteContent = null;
+
+  function renderSiteContent(data) {
+    siteContent = data;
+    document.getElementById('heroHeading').textContent = data.hero.heading;
+    document.getElementById('heroDescription').textContent = data.hero.description;
+    const heroImage = String(data.hero.imageUrl || '').replace(/["\\\r\n]/g, '');
+    document.getElementById('home').style.backgroundImage = `url("${heroImage}")`;
+    heroContentForm.elements.heading.value = data.hero.heading;
+    heroContentForm.elements.description.value = data.hero.description;
+    heroImagePreview.src = data.hero.imageUrl;
+    const paymentAccount = data.paymentAccount || {};
+    paymentAccountForm.elements.accountName.value = paymentAccount.accountName || '';
+    paymentAccountForm.elements.upiId.value = paymentAccount.upiId || '';
+    paymentAccountForm.elements.bankName.value = paymentAccount.bankName || '';
+    paymentAccountForm.elements.bankAccount.value = paymentAccount.bankAccount || '';
+    paymentAccountForm.elements.ifsc.value = paymentAccount.ifsc || '';
+
+    specialtyGrid.innerHTML = data.specialties.map((specialty) => `
+      <button class="special-box" type="button" data-specialty="${escapeHtml(specialty.id)}" aria-expanded="false" aria-controls="specialtyProfile">
+        <i class="fa-solid ${escapeHtml(specialty.icon || 'fa-stethoscope')}"></i>
+        <p>${escapeHtml(specialty.title)}</p>
+      </button>
+    `).join('');
+    newsGrid.innerHTML = data.news.map((item) => `
+      <article class="news-card">
+        <img src="${escapeHtml(item.imageUrl)}" alt="${escapeHtml(item.imageAlt || item.title)}">
+        <h4>${escapeHtml(item.title)}</h4>
+      </article>
+    `).join('') || '<p class="empty-records">No news has been published yet.</p>';
+
+    specialtyContentList.innerHTML = data.specialties.map((specialty) => `
+      <article class="site-content-row site-specialty-row">
+        <div><strong>${escapeHtml(specialty.title)}</strong><p>${escapeHtml(specialty.description || 'No description provided.')}</p></div>
+        <button type="button" class="doctor-remove-button" data-delete-specialty="${escapeHtml(specialty.id)}">Remove</button>
+      </article>
+    `).join('') || '<p class="empty-records">No specialities have been added.</p>';
+    newsContentList.innerHTML = data.news.map((item) => `
+      <form class="site-content-row site-news-row" data-news-content="${escapeHtml(item.id)}">
+        <img class="site-content-preview" src="${escapeHtml(item.imageUrl)}" alt="${escapeHtml(item.imageAlt || item.title)}">
+        <label>News title<input name="title" value="${escapeHtml(item.title)}" maxlength="160" required></label>
+        <label>Replace image<input type="file" name="image" accept="image/png,image/jpeg,image/gif"></label>
+        <label>Image description<input name="imageAlt" value="${escapeHtml(item.imageAlt || '')}" maxlength="255"></label>
+        <div class="site-content-actions">
+          <button type="submit" class="billing-submit">Save news</button>
+          <button type="button" class="doctor-remove-button" data-delete-news="${escapeHtml(item.id)}">Delete</button>
+        </div>
+      </form>
+    `).join('') || '<p class="empty-records">No news has been published.</p>';
+  }
+
+  async function readImageFile(file, required) {
+    if (!(file instanceof File) || file.size === 0) {
+      if (!required) {
+        return '';
+      }
+      throw new Error('Choose an image from your computer.');
+    }
+    if (!['image/png', 'image/jpeg', 'image/gif'].includes(file.type)) {
+      throw new Error('Choose a PNG, JPEG, or GIF image.');
+    }
+    if (file.size > 5 * 1024 * 1024) {
+      throw new Error('Choose an image no larger than 5 MB.');
+    }
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(String(reader.result || ''));
+      reader.onerror = () => reject(new Error('Unable to read the selected image.'));
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function getSiteContentPayload(action, values = {}) {
+    if (!savedUser || savedUser.role !== 'admin' || !savedUser.sessionToken) {
+      throw new Error('Please sign out and sign in again as an administrator.');
+    }
+    return { action, sessionToken: savedUser.sessionToken, ...values };
+  }
+
+  async function saveSiteContent(action, values) {
+    const result = await doctorApi('/api/site-content/manage', getSiteContentPayload(action, values));
+    await loadSiteContent();
+    siteContentMessage.textContent = result.message || 'Website content saved.';
+    siteContentMessage.className = 'form-status';
+  }
+
+  async function loadSiteContent() {
+    try {
+      const result = await doctorApi('/api/site-content');
+      const data = JSON.parse(result.data);
+      if (savedUser?.role === 'admin') {
+        const accountResult = await doctorApi('/api/site-content/payment-account', {
+          sessionToken: savedUser.sessionToken
+        });
+        data.paymentAccount = JSON.parse(accountResult.data)[0] || {};
+      }
+      renderSiteContent(data);
+      siteContentLoadMessage.hidden = true;
+      siteContentLoadMessage.textContent = '';
+    } catch (error) {
+      siteContentLoadMessage.textContent = error.message || 'Unable to load website content.';
+      siteContentLoadMessage.className = 'form-status error';
+      siteContentLoadMessage.hidden = false;
+      if (savedUser?.role === 'admin') {
+        siteContentMessage.textContent = error.message || 'Unable to load website content.';
+        siteContentMessage.className = 'form-status error';
+      }
+    }
+  }
+
+  specialtyGrid.addEventListener('click', (event) => {
+    const button = event.target.closest('.special-box[data-specialty]');
+    if (!button || !siteContent) {
+      return;
+    }
+    const specialty = siteContent.specialties.find((item) => item.id === button.dataset.specialty);
+    if (!specialty) {
+      return;
+    }
+    specialtyTitle.textContent = specialty.title;
+    specialtyDescription.textContent = specialty.description || 'Contact the hospital to learn more about this speciality.';
+    specialtyDoctor.textContent = specialty.doctor || 'Specialist profile not provided';
+    specialtyQualification.textContent = specialty.qualification || 'Contact the hospital for qualification details.';
+    specialtyProfile.hidden = false;
+    specialtyGrid.querySelectorAll('.special-box').forEach((item) => {
+      const isActive = item === button;
+      item.classList.toggle('active', isActive);
+      item.setAttribute('aria-expanded', String(isActive));
+    });
+  });
+
+  document.getElementById('closeSpecialtyProfile').addEventListener('click', () => {
+    specialtyProfile.hidden = true;
+    specialtyGrid.querySelectorAll('.special-box').forEach((button) => {
+      button.classList.remove('active');
+      button.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  const doctorAvailabilityDate = document.getElementById('doctorAvailabilityDate');
+  const doctorRoster = document.getElementById('doctorRoster');
+  const doctorRosterMessage = document.getElementById('doctorRosterMessage');
+  const availableDoctorCount = document.getElementById('availableDoctorCount');
+  const doctorAdminPanel = document.getElementById('doctorAdminPanel');
+  const doctorAdminList = document.getElementById('doctorAdminList');
+  const doctorAdminMessage = document.getElementById('doctorAdminMessage');
+  const addDoctorForm = document.getElementById('addDoctorForm');
+  const addAdminForm = document.getElementById('addAdminForm');
+  const addAdminMessage = document.getElementById('addAdminMessage');
+  const adminAccountList = document.getElementById('adminAccountList');
+  const adminAccountMessage = document.getElementById('adminAccountMessage');
+  const pendingRegistrationList = document.getElementById('pendingRegistrationList');
+  const pendingRegistrationMessage = document.getElementById('pendingRegistrationMessage');
+  const refreshPendingRegistrations = document.getElementById('refreshPendingRegistrations');
+  const staffDoctorAccountList = document.getElementById('staffDoctorAccountList');
+  const staffDoctorAccountMessage = document.getElementById('staffDoctorAccountMessage');
+  const refreshStaffDoctorAccounts = document.getElementById('refreshStaffDoctorAccounts');
+  const managementDashboard = document.getElementById('managementDashboard');
+  const managementDate = document.getElementById('managementDate');
+  const managementDateLabel = document.getElementById('managementDateLabel');
+  const managementTitle = document.getElementById('managementTitle');
+  const managementIntro = document.getElementById('managementIntro');
+  const managementMessage = document.getElementById('managementMessage');
+  const managementAppointments = document.getElementById('managementAppointments');
+  const appointmentsPanel = document.getElementById('appointmentsPanel');
+  const adminManagementContent = document.getElementById('adminManagementContent');
+  const adminOverviewContent = document.getElementById('adminOverviewContent');
+  const billingPanel = document.getElementById('billingPanel');
+  const doctorsSection = document.getElementById('doctors');
+  const administratorAccountsPanel = document.getElementById('administratorAccountsPanel');
+  const doctorControlsPanel = document.getElementById('doctorControlsPanel');
+  const billingForm = document.getElementById('billingForm');
+  const billingItems = document.getElementById('billingItems');
+  const billingType = document.getElementById('billingType');
+  const billingItemsTitle = document.getElementById('billingItemsTitle');
+  const addBillingItem = document.getElementById('addBillingItem');
+  const billingMessage = document.getElementById('billingMessage');
+  const billingRecords = document.getElementById('billingRecords');
+  const billingDate = document.getElementById('billingDate');
+  const navRight = document.querySelector('#mainNav > .nav-right');
+  const workspaceAccountSlot = document.getElementById('workspaceAccountSlot');
+  const userPanel = document.querySelector('.user-panel');
+  const managementStatusLabels = ['requested', 'confirmed', 'completed', 'cancelled'];
+  function getLocalDateString() {
+    const now = new Date();
+    const localDate = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+    return localDate.toISOString().slice(0, 10);
+  }
+
+  async function doctorApi(url, payload) {
+    let response;
+    try {
+      response = await fetch(`${DOCTOR_API_BASE_URL}${url}`, payload ? {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      } : {});
+    } catch (error) {
+      throw new Error('Cannot connect to the hospital server. Start it with run_backend.bat and try again.');
+    }
+
+    const responseText = await response.text();
+    let data;
+    try {
+      data = JSON.parse(responseText);
+    } catch (error) {
+      throw new Error(`The hospital server returned an invalid response (HTTP ${response.status}). Check that the server is running.`);
+    }
+    if (!response.ok || String(data.success).toLowerCase() === 'false') {
+      throw new Error(data.message || 'The doctor request could not be completed.');
+    }
+    return data;
+  }
+
+  function formatCurrency(amount) {
+    return new Intl.NumberFormat('en-IN', {
+      style: 'currency',
+      currency: 'INR',
+      maximumFractionDigits: 2
+    }).format(Number(amount) || 0);
+  }
+
+  function updateAppointmentDoctorFee() {
+    if (!appointmentDoctorSelect || !appointmentDoctorFee) {
+      return;
+    }
+    const selectedDoctor = appointmentDoctors.find((doctor) => doctor.id === appointmentDoctorSelect.value);
+    if (!selectedDoctor) {
+      appointmentDoctorFee.textContent = 'Choose a doctor to view consultation fee.';
+      appointmentDoctorPhoto.hidden = true;
+      return;
+    }
+    appointmentDoctorFee.textContent = `${selectedDoctor.name} — ${formatCurrency(selectedDoctor.fee || 0)} consultation fee`;
+    appointmentDoctorPhoto.src = selectedDoctor.photoUrl || '';
+    appointmentDoctorPhoto.alt = `${selectedDoctor.name} portrait`;
+    appointmentDoctorPhoto.hidden = !selectedDoctor.photoUrl;
+  }
+
+  async function loadAppointmentDoctors(date = appointmentDate?.value || getLocalDateString()) {
+    if (!appointmentDoctorSelect) {
+      return;
+    }
+    try {
+      const data = await doctorApi(`/api/doctors?date=${encodeURIComponent(date)}`);
+      const doctors = JSON.parse(data.data || '[]');
+      appointmentDoctors.length = 0;
+      appointmentDoctors.push(...doctors.filter((doctor) => doctor.available === 'true'));
+      if (!appointmentDoctors.length) {
+        appointmentDoctorSelect.innerHTML = '<option value="">No doctors available for this date</option>';
+        appointmentDoctorSelect.disabled = true;
+        appointmentDoctorFee.textContent = 'No doctors are available for this date. Please choose another date.';
+        appointmentDoctorPhoto.hidden = true;
+        return;
+      }
+      appointmentDoctorSelect.disabled = false;
+      appointmentDoctorSelect.innerHTML = '<option value="">Select doctor</option>' + appointmentDoctors.map((doctor) => `
+        <option value="${escapeHtml(doctor.id)}">${escapeHtml(doctor.name)} — ${escapeHtml(doctor.specialty)}</option>
+      `).join('');
+      appointmentDoctorSelect.value = '';
+      updateAppointmentDoctorFee();
+    } catch (error) {
+      appointmentDoctorSelect.innerHTML = '<option value="">Doctors unavailable</option>';
+      appointmentDoctorSelect.disabled = true;
+      appointmentDoctorPhoto.hidden = true;
+      if (appointmentDoctorFee) {
+        appointmentDoctorFee.textContent = error.message || 'Unable to load doctors.';
+      }
+    }
+  }
+
+  function renderTrendChart(element, trend, key, formatter) {
+    if (!element) {
+      return;
+    }
+    const values = trend.map((entry) => Number(entry[key]) || 0);
+    const maximum = Math.max(...values, 1);
+    element.innerHTML = trend.map((entry) => {
+      const value = Number(entry[key]) || 0;
+      const width = value === 0 ? 0 : Math.max(4, value / maximum * 100);
+      return `
+        <div class="trend-row">
+          <time datetime="${escapeHtml(entry.date)}">${escapeHtml(entry.date.slice(5))}</time>
+          <div class="trend-track"><span style="width:${width}%"></span></div>
+          <strong>${escapeHtml(formatter(value))}</strong>
+        </div>
+      `;
+    }).join('');
+  }
+
+  async function loadManagementDashboard() {
+    if (!managementDashboard || savedUser?.role !== 'admin' || !managementDate?.value) {
+      return;
+    }
+    managementMessage.textContent = '';
+    managementMessage.className = 'form-status';
+    try {
+      const result = await doctorApi('/api/management', {
+        action: 'dashboard',
+        date: managementDate.value,
+        sessionToken: savedUser.sessionToken
+      });
+      const appointments = JSON.parse(result.appointments);
+      const statuses = JSON.parse(result.statuses);
+      const trend = JSON.parse(result.trend);
+      document.getElementById('managementAppointmentCount').textContent = result.appointmentCount;
+      document.getElementById('managementPatientCount').textContent = result.patientVisits;
+      document.getElementById('managementRevenue').textContent = formatCurrency(result.dailyRevenue);
+      renderTrendChart(document.getElementById('patientTrendChart'), trend, 'patients', (value) => String(value));
+      renderTrendChart(document.getElementById('revenueTrendChart'), trend, 'revenue', (value) => formatCurrency(value));
+      renderManagementWorkflow(statuses);
+      renderManagementAppointments(appointments);
+    } catch (error) {
+      managementMessage.textContent = error.message || 'Unable to load management data.';
+      managementMessage.className = 'form-status error';
+      managementAppointments.innerHTML = '';
+    }
+  }
+
+  function renderManagementWorkflow(statuses) {
+    const workflow = document.getElementById('managementWorkflow');
+    const descriptions = {
+      requested: 'New request',
+      confirmed: 'Approved + email sent',
+      completed: 'Patient visit',
+      cancelled: 'Cancelled'
+    };
+    workflow.innerHTML = statuses.map((item) => `
+      <div class="workflow-step workflow-${escapeHtml(item.status)}">
+        <span>${escapeHtml(descriptions[item.status] || item.status)}</span>
+        <strong>${escapeHtml(item.count)}</strong>
+      </div>
+    `).join('');
+  }
+
+  function renderManagementAppointments(appointments) {
+    if (!appointments.length) {
+      managementAppointments.innerHTML = '<p class="empty-records">No appointment requests for this date.</p>';
+      return;
+    }
+
+    managementAppointments.innerHTML = appointments.map((appointment) => {
+      const statusOptions = managementStatusLabels.map((status) => `
+        <option value="${status}" ${appointment.status === status ? 'selected' : ''}>${status === 'confirmed' ? 'Approve + email patient' : status[0].toUpperCase() + status.slice(1)}</option>
+      `).join('');
+      const fee = Number(appointment.doctorFee) || 0;
+      const paid = Number(appointment.paidTotal) || 0;
+      const remaining = Math.max(0, fee - paid);
+      const paymentForm = remaining > 0 ? `
+        <form class="management-payment-form" data-payment-form="${escapeHtml(appointment.id)}">
+          <label>
+            Received amount (INR)
+            <input type="number" name="amount" min="0.01" max="${remaining.toFixed(2)}" step="0.01" required>
+          </label>
+          <label>
+            Method
+            <select name="method" required>
+              <option value="cash">Cash</option>
+              <option value="upi">UPI</option>
+              <option value="card">Card</option>
+              <option value="bank transfer">Bank transfer</option>
+            </select>
+          </label>
+          <button type="submit">Record payment</button>
+        </form>
+      ` : '<p class="management-payment-complete">Appointment fee fully paid.</p>';
+      return `
+        <article class="management-appointment" data-appointment-id="${escapeHtml(appointment.id)}">
+          <div class="management-patient">
+            <h4>${escapeHtml(appointment.name)}</h4>
+            <span>${escapeHtml(appointment.email)} · ${escapeHtml(appointment.mobile)}</span>
+            <span>${escapeHtml(appointment.date)} at ${escapeHtml(appointment.time)}</span>
+            <span>Doctor: ${escapeHtml(appointment.doctorName || 'Not selected')} · Fee: ${escapeHtml(formatCurrency(appointment.doctorFee || 0))}</span>
+            <span>Approving this request emails payment options to the patient.</span>
+            <span>Reason: ${escapeHtml(appointment.illness || 'Not provided')}</span>
+            <p>${escapeHtml(appointment.message || 'No additional notes.')}</p>
+            <strong>Paid: ${escapeHtml(formatCurrency(appointment.paidTotal))}</strong>
+          </div>
+          <div class="management-appointment-actions">
+            <label class="management-status">
+              Appointment status
+              <select data-appointment-status="${escapeHtml(appointment.id)}">${statusOptions}</select>
+            </label>
+            ${appointment.status === 'confirmed' ? `<button type="button" class="management-resend-email" data-resend-approval-email="${escapeHtml(appointment.id)}">Resend approval email</button>` : ''}
+            ${paymentForm}
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    managementAppointments.querySelectorAll('[data-appointment-status]').forEach((select) => {
+      select.addEventListener('change', async () => {
+        const previousStatus = select.dataset.savedStatus || select.value;
+        select.disabled = true;
+        try {
+          await doctorApi('/api/management', {
+            action: 'appointment-status',
+            appointmentId: select.dataset.appointmentStatus,
+            status: select.value,
+            sessionToken: savedUser.sessionToken
+          });
+          select.dataset.savedStatus = select.value;
+          await loadManagementDashboard();
+        } catch (error) {
+          select.value = previousStatus;
+          managementMessage.textContent = error.message || 'Unable to update appointment status.';
+          managementMessage.className = 'form-status error';
+        } finally {
+          select.disabled = false;
+        }
+      });
+      select.dataset.savedStatus = select.value;
+    });
+
+    managementAppointments.querySelectorAll('[data-resend-approval-email]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        button.disabled = true;
+        managementMessage.textContent = '';
+        try {
+          const result = await doctorApi('/api/management', {
+            action: 'resend-appointment-approval',
+            appointmentId: button.dataset.resendApprovalEmail,
+            sessionToken: savedUser.sessionToken
+          });
+          managementMessage.textContent = result.message;
+          managementMessage.className = 'form-status success';
+        } catch (error) {
+          managementMessage.textContent = error.message || 'Unable to resend the approval email.';
+          managementMessage.className = 'form-status error';
+        } finally {
+          button.disabled = false;
+        }
+      });
+    });
+
+    managementAppointments.querySelectorAll('[data-payment-form]').forEach((form) => {
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const submitButton = form.querySelector('button[type="submit"]');
+        const formData = new FormData(form);
+        submitButton.disabled = true;
+        managementMessage.textContent = '';
+        try {
+          await doctorApi('/api/management', {
+            action: 'record-payment',
+            appointmentId: form.dataset.paymentForm,
+            amount: formData.get('amount'),
+            method: formData.get('method'),
+            date: managementDate.value,
+            sessionToken: savedUser.sessionToken
+          });
+          await loadManagementDashboard();
+          managementMessage.textContent = 'Payment recorded successfully.';
+        } catch (error) {
+          managementMessage.textContent = error.message || 'Unable to record the payment.';
+          managementMessage.className = 'form-status error';
+          submitButton.disabled = false;
+        }
+      });
+    });
+  }
+
+  function showDashboardView(view) {
+    const isAdmin = savedUser?.role === 'admin';
+    const showOverview = isAdmin && view === 'overview';
+    const showAppointments = isAdmin && view === 'appointments';
+    const showDoctors = isAdmin && view === 'doctors';
+    const showAdministration = isAdmin && view === 'administration';
+    const showWebsiteContent = isAdmin && view === 'website-content';
+
+    billingPanel.hidden = view !== 'billing';
+    adminOverviewContent.hidden = !showOverview;
+    appointmentsPanel.hidden = !showAppointments;
+    siteContentPanel.hidden = !showWebsiteContent;
+    doctorsSection.hidden = !showDoctors && !showAdministration;
+    doctorAdminPanel.hidden = !showDoctors && !showAdministration;
+    doctorControlsPanel.hidden = !showDoctors;
+    administratorAccountsPanel.hidden = !showAdministration;
+    managementDateLabel.hidden = !isAdmin || (!showOverview && !showAppointments);
+    document.body.classList.toggle('admin-settings', showAdministration);
+
+    const views = {
+      overview: ['Management Dashboard', 'Daily patients, appointments, and recorded payments.'],
+      billing: ['Patient and Pharmacy Billing', 'Create patient service and pharmacy bills, then record payments.'],
+      appointments: ['Appointments', 'Review requests and update the status of each visit.'],
+      doctors: ['Doctors & Availability', 'Manage the doctor directory and daily availability.'],
+      administration: ['Administration', 'Manage administrator accounts and access.'],
+      'website-content': ['Website Content', 'Manage the public homepage, specialities, and latest news.']
+    };
+    const [title, intro] = views[view] || views.overview;
+    managementTitle.textContent = title;
+    managementIntro.textContent = intro;
+  }
+
+  function showDashboardWorkspace(view) {
+    document.body.classList.add('dashboard-mode', `${savedUser.role}-dashboard`);
+    managementDashboard.hidden = false;
+    workspaceAccountSlot.append(userPanel);
+    userPanel.classList.add('workspace-account');
+
+    const navigationItems = savedUser.role === 'admin'
+      ? [
+          ['Overview', '#dashboardOverview', 'fa-chart-pie', 'overview'],
+          ['Billing', '#billingPanel', 'fa-file-invoice-dollar', 'billing'],
+          ['Appointments', '#managementAppointments', 'fa-calendar-check', 'appointments'],
+          ['Doctors', '#doctors', 'fa-user-doctor', 'doctors'],
+          ['Website Content', '#siteContentPanel', 'fa-images', 'website-content'],
+          ['Administration', '#doctorAdminPanel', 'fa-users-gear', 'administration']
+        ]
+      : [['Billing', '#billingPanel', 'fa-file-invoice-dollar', 'billing']];
+    navigationItems.push(['Hospital website', '#home', 'fa-house', 'website']);
+
+    const navigationList = document.querySelector('#mainNav > ul');
+    navigationList.innerHTML = navigationItems.map(([label, target, icon, itemView]) => `
+      <li><a class="dashboard-link${itemView === view ? ' active' : ''}" href="${target}" data-dashboard-view="${itemView}">
+        <i class="fa-solid ${icon}" aria-hidden="true"></i><span>${label}</span>
+      </a></li>
+    `).join('');
+    navigationList.querySelectorAll('.dashboard-link').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        if (link.dataset.dashboardView === 'website') {
+          showPublicWebsite();
+          return;
+        }
+        navigationList.querySelectorAll('.dashboard-link').forEach((item) => item.classList.remove('active'));
+        link.classList.add('active');
+        showDashboardView(link.dataset.dashboardView);
+      });
+    });
+
+    showDashboardView(view);
+  }
+
+  function showPublicWebsite() {
+    document.body.classList.remove('dashboard-mode', 'admin-dashboard', 'staff-dashboard', 'admin-settings');
+    navRight.append(userPanel);
+    userPanel.classList.remove('workspace-account');
+    managementDashboard.hidden = true;
+    billingPanel.hidden = true;
+    appointmentsPanel.hidden = true;
+    adminManagementContent.hidden = false;
+    adminOverviewContent.hidden = false;
+    doctorsSection.hidden = false;
+    doctorAdminPanel.hidden = savedUser.role !== 'admin';
+    doctorControlsPanel.hidden = false;
+    administratorAccountsPanel.hidden = false;
+
+    const navigationList = document.querySelector('#mainNav > ul');
+    navigationList.innerHTML = publicNavigationMarkup;
+    const managementNavItem = document.getElementById('managementNavItem');
+    const managementNavLink = document.getElementById('managementNavLink');
+    managementNavItem.hidden = false;
+    managementNavLink.textContent = savedUser.role === 'staff' ? 'Billing' : 'Management';
+    managementNavLink.addEventListener('click', (event) => {
+      event.preventDefault();
+      showDashboardWorkspace(savedUser.role === 'admin' ? 'overview' : 'billing');
+    });
+  }
+
+  function renderBillingItem(index) {
+    const isPharmacy = billingType.value === 'pharmacy';
+    const row = document.createElement('div');
+    row.className = 'billing-item-row';
+    row.innerHTML = `
+      <label>${isPharmacy ? 'Medicine name' : 'Service name'}
+        <input type="text" name="item${index}Name" maxlength="120" placeholder="${isPharmacy ? 'Medicine name' : 'Consultation fee'}" required>
+      </label>
+      <label>Quantity
+        <input type="number" name="item${index}Quantity" min="0.001" step="0.001" value="1" required>
+      </label>
+      <label>Unit price (INR)
+        <input type="number" name="item${index}UnitPrice" min="0.01" step="0.01" required>
+      </label>
+      ${isPharmacy ? '<button type="button" class="billing-remove-item" aria-label="Remove item">Remove</button>' : ''}
+    `;
+    row.querySelectorAll('input').forEach((input) => input.addEventListener('input', updateBillingTotal));
+    const removeButton = row.querySelector('.billing-remove-item');
+    if (removeButton) {
+      removeButton.addEventListener('click', () => {
+        row.remove();
+        renumberBillingItems();
+        updateBillingTotal();
+      });
+    }
+    return row;
+  }
+
+  function renumberBillingItems() {
+    [...billingItems.querySelectorAll('.billing-item-row')].forEach((row, index) => {
+      row.querySelectorAll('input').forEach((input) => {
+        input.name = input.name.replace(/^item\d+/, `item${index}`);
+      });
+    });
+  }
+
+  function updateBillingTotal() {
+    const total = [...billingItems.querySelectorAll('.billing-item-row')].reduce((sum, row) => {
+      const quantity = Number(row.querySelector('[name$="Quantity"]').value) || 0;
+      const unitPrice = Number(row.querySelector('[name$="UnitPrice"]').value) || 0;
+      return sum + Math.round(quantity * unitPrice * 100) / 100;
+    }, 0);
+    document.getElementById('billingTotal').value = formatCurrency(total);
+  }
+
+  function configureBillingItems() {
+    const isPharmacy = billingType.value === 'pharmacy';
+    billingItemsTitle.textContent = isPharmacy ? 'Medicines' : 'Service / charge';
+    addBillingItem.hidden = !isPharmacy;
+    billingItems.replaceChildren(renderBillingItem(0));
+    updateBillingTotal();
+  }
+
+  async function loadBillingRecords() {
+    if (!billingRecords || !['admin', 'staff'].includes(savedUser?.role)) {
+      return;
+    }
+    try {
+      const result = await doctorApi('/api/billing', {
+        action: 'list',
+        sessionToken: savedUser.sessionToken
+      });
+      const bills = JSON.parse(result.data);
+      if (!bills.length) {
+        billingRecords.innerHTML = '<p class="empty-records">No bills recorded yet.</p>';
+        return;
+      }
+      billingRecords.innerHTML = bills.map((bill) => {
+        const items = JSON.parse(bill.items).map((item) =>
+          `<li>${escapeHtml(item.name)} × ${escapeHtml(item.quantity)} — ${escapeHtml(formatCurrency(item.lineTotal))}</li>`
+        ).join('');
+        const paymentForm = Number(bill.due) > 0 ? `
+          <form class="billing-payment-form" data-bill-payment="${escapeHtml(bill.id)}">
+            <label>Receive payment (due ${escapeHtml(formatCurrency(bill.due))})
+              <input type="number" name="amount" min="0.01" max="${escapeHtml(bill.due)}" step="0.01" required>
+            </label>
+            <label>Method
+              <select name="method">
+                <option value="cash">Cash</option><option value="upi">UPI</option>
+                <option value="card">Card</option><option value="bank transfer">Bank transfer</option>
+              </select>
+            </label>
+            <button type="submit">Record payment</button>
+          </form>` : '<strong class="billing-paid">Paid in full</strong>';
+        return `
+          <article class="billing-record">
+            <div class="billing-record-heading">
+              <strong>${escapeHtml(bill.patientName)}</strong>
+              <span>${bill.billType === 'pharmacy' ? 'Pharmacy' : 'Service'} · ${escapeHtml(bill.date)}</span>
+            </div>
+            <span>Patient ID/contact: ${escapeHtml(bill.patientReference || 'Not provided')}</span>
+            <ul>${items}</ul>
+            <div class="billing-record-totals">
+              <span>Total: ${escapeHtml(formatCurrency(bill.total))}</span>
+              <span>Received: ${escapeHtml(formatCurrency(bill.amountPaid))}</span>
+              <strong>Due: ${escapeHtml(formatCurrency(bill.due))}</strong>
+            </div>
+            ${paymentForm}
+          </article>`;
+      }).join('');
+
+      billingRecords.querySelectorAll('[data-bill-payment]').forEach((form) => {
+        form.addEventListener('submit', async (event) => {
+          event.preventDefault();
+          const button = form.querySelector('button[type="submit"]');
+          const formData = new FormData(form);
+          button.disabled = true;
+          billingMessage.textContent = '';
+          try {
+            await doctorApi('/api/billing', {
+              action: 'record-payment',
+              billId: form.dataset.billPayment,
+              amount: formData.get('amount'),
+              method: formData.get('method'),
+              date: getLocalDateString(),
+              sessionToken: savedUser.sessionToken
+            });
+            billingMessage.textContent = 'Payment recorded successfully.';
+            billingMessage.className = 'form-status success';
+            await loadBillingRecords();
+          } catch (error) {
+            billingMessage.textContent = error.message || 'Unable to record payment.';
+            billingMessage.className = 'form-status error';
+            button.disabled = false;
+          }
+        });
+      });
+    } catch (error) {
+      billingMessage.textContent = error.message || 'Unable to load bills.';
+      billingMessage.className = 'form-status error';
+      billingRecords.innerHTML = '';
+    }
+  }
+
+  if (billingForm && ['admin', 'staff'].includes(savedUser?.role)) {
+    billingDate.value = getLocalDateString();
+    configureBillingItems();
+    billingType.addEventListener('change', configureBillingItems);
+    addBillingItem.addEventListener('click', () => {
+      const currentItems = billingItems.querySelectorAll('.billing-item-row');
+      if (currentItems.length < 50) {
+        billingItems.appendChild(renderBillingItem(currentItems.length));
+      }
+    });
+    billingForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const button = billingForm.querySelector('.billing-submit');
+      const formData = new FormData(billingForm);
+      const rows = [...billingItems.querySelectorAll('.billing-item-row')];
+      const payload = {
+        action: 'create',
+        sessionToken: savedUser.sessionToken,
+        patientName: formData.get('patientName'),
+        patientReference: formData.get('patientReference'),
+        billType: formData.get('billType'),
+        date: formData.get('date'),
+        amountReceived: formData.get('amountReceived'),
+        method: formData.get('method'),
+        itemCount: String(rows.length)
+      };
+      rows.forEach((row, index) => {
+        payload[`item${index}Name`] = row.querySelector('[name$="Name"]').value;
+        payload[`item${index}Quantity`] = row.querySelector('[name$="Quantity"]').value;
+        payload[`item${index}UnitPrice`] = row.querySelector('[name$="UnitPrice"]').value;
+      });
+      button.disabled = true;
+      billingMessage.textContent = '';
+      try {
+        await doctorApi('/api/billing', payload);
+        billingForm.reset();
+        billingDate.value = getLocalDateString();
+        billingType.value = 'service';
+        configureBillingItems();
+        billingMessage.textContent = 'Bill saved successfully.';
+        billingMessage.className = 'form-status success';
+        await loadBillingRecords();
+      } catch (error) {
+        billingMessage.textContent = error.message || 'Unable to save the bill.';
+        billingMessage.className = 'form-status error';
+      } finally {
+        button.disabled = false;
+      }
+    });
+    loadBillingRecords();
+  }
+
+  if (['admin', 'staff'].includes(savedUser?.role) && managementDashboard) {
+    showDashboardWorkspace(savedUser.role === 'admin' ? 'overview' : 'billing');
+    managementDate.value = getLocalDateString();
+    if (savedUser.role === 'admin') {
+      managementDate.addEventListener('change', loadManagementDashboard);
+      loadManagementDashboard();
+    }
+  }
+
+  function getAdminDoctorPayload(action, values = {}) {
+    if (!savedUser || savedUser.role !== 'admin' || !savedUser.sessionToken) {
+      throw new Error('Please sign out and sign in again as an administrator.');
+    }
+    return { action, sessionToken: savedUser.sessionToken, ...values };
+  }
+
+  async function loadAdminAccounts() {
+    if (!adminAccountList || savedUser?.role !== 'admin') {
+      return;
+    }
+    adminAccountMessage.textContent = '';
+    try {
+      const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload('list-admins'));
+      renderAdminAccounts(JSON.parse(result.data));
+    } catch (error) {
+      adminAccountList.innerHTML = '';
+      adminAccountMessage.textContent = error.message || 'Unable to load administrator accounts.';
+      adminAccountMessage.className = 'form-status error';
+    }
+  }
+
+  async function loadPendingRegistrations() {
+    if (!pendingRegistrationList || savedUser?.role !== 'admin') {
+      return;
+    }
+    pendingRegistrationMessage.textContent = '';
+    try {
+      const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload('list-pending-registrations'));
+      renderPendingRegistrations(JSON.parse(result.data));
+    } catch (error) {
+      pendingRegistrationList.innerHTML = '';
+      pendingRegistrationMessage.textContent = error.message || 'Unable to load approval requests.';
+      pendingRegistrationMessage.className = 'form-status error';
+    }
+  }
+
+  function renderPendingRegistrations(accounts) {
+    pendingRegistrationList.innerHTML = accounts.map((account) => `
+      <div class="admin-account-row">
+        <div>
+          <strong>${escapeHtml(account.name)}</strong>
+          <span>${escapeHtml(account.role)} · ${escapeHtml(account.email)}</span>
+        </div>
+        <div class="admin-account-actions">
+          <button type="button" data-review-registration="approve" data-account-id="${escapeHtml(account.id)}"
+            data-registration-role="${escapeHtml(account.role)}">Approve</button>
+          <button type="button" class="doctor-remove-button" data-review-registration="reject"
+            data-account-id="${escapeHtml(account.id)}" data-registration-role="${escapeHtml(account.role)}">Reject</button>
+        </div>
+      </div>
+    `).join('') || '<p class="empty-records">No pending staff or doctor registrations.</p>';
+
+    pendingRegistrationList.querySelectorAll('[data-review-registration]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const decision = button.dataset.reviewRegistration;
+        const accountName = button.closest('.admin-account-row').querySelector('strong').textContent;
+        if (decision === 'reject'
+          && !window.confirm(`Reject ${accountName}'s registration and permanently remove their account data?`)) {
+          return;
+        }
+        button.disabled = true;
+        pendingRegistrationMessage.textContent = '';
+        try {
+          const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload(
+            decision === 'approve' ? 'approve-registration' : 'reject-registration', {
+            accountId: button.dataset.accountId,
+            role: button.dataset.registrationRole
+          }));
+          await loadPendingRegistrations();
+          pendingRegistrationMessage.textContent = result.message || `Registration ${decision === 'approve' ? 'approved' : 'rejected'}.`;
+          pendingRegistrationMessage.className = 'form-status';
+        } catch (error) {
+          pendingRegistrationMessage.textContent = error.message || `Unable to ${decision} registration.`;
+          pendingRegistrationMessage.className = 'form-status error';
+          button.disabled = false;
+        }
+      });
+    });
+  }
+
+  async function loadStaffDoctorAccounts() {
+    if (!staffDoctorAccountList || savedUser?.role !== 'admin') {
+      return;
+    }
+    staffDoctorAccountMessage.textContent = '';
+    try {
+      const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload('list-staff-doctor-accounts'));
+      renderStaffDoctorAccounts(JSON.parse(result.data));
+    } catch (error) {
+      staffDoctorAccountList.innerHTML = '';
+      staffDoctorAccountMessage.textContent = error.message || 'Unable to load staff and doctor accounts.';
+      staffDoctorAccountMessage.className = 'form-status error';
+    }
+  }
+
+  function renderStaffDoctorAccounts(accounts) {
+    staffDoctorAccountList.innerHTML = accounts.map((account) => `
+      <div class="admin-account-row">
+        <div>
+          <strong>${escapeHtml(account.name)}</strong>
+          <span>${escapeHtml(account.role)} · ${escapeHtml(account.email)}</span>
+          <span>Status: ${escapeHtml(account.status)}</span>
+        </div>
+        <div class="admin-account-actions">
+          ${account.status === 'approved'
+            ? `<button type="button" class="doctor-remove-button" data-account-status="deactivate"
+                data-account-id="${escapeHtml(account.id)}" data-registration-role="${escapeHtml(account.role)}">Deactivate</button>`
+            : `<button type="button" data-account-status="reactivate"
+                data-account-id="${escapeHtml(account.id)}" data-registration-role="${escapeHtml(account.role)}">Reactivate</button>`}
+        </div>
+      </div>
+    `).join('') || '<p class="empty-records">No approved or inactive staff/doctor accounts.</p>';
+
+    staffDoctorAccountList.querySelectorAll('[data-account-status]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const action = button.dataset.accountStatus;
+        const accountName = button.closest('.admin-account-row').querySelector('strong').textContent;
+        if (action === 'deactivate'
+          && !window.confirm(`Deactivate ${accountName}'s account and sign out their active sessions?`)) {
+          return;
+        }
+        button.disabled = true;
+        staffDoctorAccountMessage.textContent = '';
+        try {
+          const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload(
+            action === 'deactivate' ? 'deactivate-staff-doctor' : 'reactivate-staff-doctor', {
+              accountId: button.dataset.accountId,
+              role: button.dataset.registrationRole
+            }));
+          await loadStaffDoctorAccounts();
+          staffDoctorAccountMessage.textContent = result.message || `Account ${action === 'deactivate' ? 'deactivated' : 'reactivated'}.`;
+          staffDoctorAccountMessage.className = 'form-status';
+        } catch (error) {
+          staffDoctorAccountMessage.textContent = error.message || `Unable to ${action} account.`;
+          staffDoctorAccountMessage.className = 'form-status error';
+          button.disabled = false;
+        }
+      });
+    });
+  }
+
+  function renderAdminAccounts(accounts) {
+    adminAccountList.innerHTML = accounts.map((account) => `
+      <form class="admin-account-row" data-admin-account="${escapeHtml(account.id)}" data-current="${escapeHtml(account.current)}">
+        <label>
+          Administrator name
+          <input type="text" name="name" value="${escapeHtml(account.name)}" maxlength="100" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" value="${escapeHtml(account.email)}" maxlength="254" required>
+        </label>
+        <label>
+          New password
+          <input type="password" name="password" minlength="6" placeholder="Leave blank to keep current">
+        </label>
+        <div class="admin-account-actions">
+          <button type="submit">Save changes</button>
+          ${account.current === 'true' ? '<span>Current account</span>' : '<button type="button" class="doctor-remove-button" data-delete-admin>Delete</button>'}
+        </div>
+      </form>
+    `).join('') || '<p class="empty-records">No administrator accounts found.</p>';
+
+    adminAccountList.querySelectorAll('[data-admin-account]').forEach((form) => {
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const formData = new FormData(form);
+        const values = {
+          accountId: form.dataset.adminAccount,
+          name: String(formData.get('name') || '').trim(),
+          email: String(formData.get('email') || '').trim(),
+          password: String(formData.get('password') || '')
+        };
+        const button = form.querySelector('button[type="submit"]');
+        button.disabled = true;
+        adminAccountMessage.textContent = '';
+        try {
+          const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload('update-admin', values));
+          adminAccountMessage.textContent = result.message || 'Administrator account updated.';
+          adminAccountMessage.className = 'form-status';
+          if (form.dataset.current === 'true' || accountIsCurrent(form.dataset.adminAccount)) {
+            const currentUser = { ...savedUser, name: values.name, email: values.email };
+            localStorage.setItem('hospitalUser', JSON.stringify(currentUser));
+          }
+          await loadAdminAccounts();
+        } catch (error) {
+          adminAccountMessage.textContent = error.message || 'Unable to update administrator account.';
+          adminAccountMessage.className = 'form-status error';
+          button.disabled = false;
+        }
+      });
+
+      const deleteButton = form.querySelector('[data-delete-admin]');
+      if (deleteButton) {
+        deleteButton.addEventListener('click', async () => {
+          if (!window.confirm('Delete this administrator account? They will no longer be able to sign in.')) {
+            return;
+          }
+          deleteButton.disabled = true;
+          adminAccountMessage.textContent = '';
+          try {
+            const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload('delete-admin', {
+              accountId: form.dataset.adminAccount
+            }));
+            adminAccountMessage.textContent = result.message || 'Administrator account deleted.';
+            adminAccountMessage.className = 'form-status';
+            await loadAdminAccounts();
+          } catch (error) {
+            adminAccountMessage.textContent = error.message || 'Unable to delete administrator account.';
+            adminAccountMessage.className = 'form-status error';
+            deleteButton.disabled = false;
+          }
+        });
+      }
+    });
+  }
+
+  function accountIsCurrent(accountId) {
+    return savedUser?.userId && savedUser.userId.toLowerCase() === accountId.toLowerCase();
+  }
+
+  function renderDoctorManagement(doctors, date) {
+    if (!doctorAdminPanel || savedUser?.role !== 'admin') {
+      return;
+    }
+    doctorAdminList.innerHTML = doctors.map((doctor) => `
+      <div class="doctor-admin-row">
+        <div>
+          <strong>${escapeHtml(doctor.name)}</strong>
+          <span>${escapeHtml(doctor.specialty)}</span>
+          <small>Fee: ${escapeHtml(formatCurrency(Number(doctor.fee || 0)))}</small>
+          ${doctor.photoUrl ? `<img class="doctor-admin-photo-preview" src="${escapeHtml(doctor.photoUrl)}" alt="${escapeHtml(doctor.name)}">` : '<small>Photo not set</small>'}
+        </div>
+        <label class="doctor-edit-field">
+          Consultation fee (INR)
+          <input type="number" data-doctor-fee min="0" step="0.01" value="${escapeHtml(doctor.fee || '0')}">
+        </label>
+        <label class="doctor-edit-field">
+          Choose replacement photo
+          <input type="file" data-doctor-photo accept="image/png,image/jpeg,image/gif">
+        </label>
+        <label class="doctor-presence">
+          <input type="checkbox" data-doctor-availability="${escapeHtml(doctor.id)}" ${doctor.available === 'true' ? 'checked' : ''}>
+          Present on selected date
+        </label>
+        <div class="doctor-admin-actions">
+          <button type="button" class="doctor-save-button" data-update-doctor="${escapeHtml(doctor.id)}">Save fee/photo</button>
+          <button type="button" class="doctor-remove-button" data-remove-doctor="${escapeHtml(doctor.id)}">Remove</button>
+        </div>
+      </div>
+    `).join('') || '<p>No doctors in the directory. Add a doctor above.</p>';
+
+    doctorAdminList.querySelectorAll('[data-doctor-availability]').forEach((checkbox) => {
+      checkbox.addEventListener('change', async () => {
+        checkbox.disabled = true;
+        doctorAdminMessage.textContent = '';
+        try {
+          await doctorApi('/api/doctors/manage', getAdminDoctorPayload('availability', {
+            doctorId: checkbox.dataset.doctorAvailability,
+            date,
+            available: String(checkbox.checked)
+          }));
+          await loadDoctorRoster();
+          await loadAppointmentDoctors(appointmentDate?.value || getLocalDateString());
+          doctorAdminMessage.textContent = 'Doctor availability saved.';
+        } catch (error) {
+          checkbox.checked = !checkbox.checked;
+          doctorAdminMessage.textContent = error.message || 'Could not save availability.';
+        } finally {
+          checkbox.disabled = false;
+        }
+      });
+    });
+
+    doctorAdminList.querySelectorAll('[data-update-doctor]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const row = button.closest('.doctor-admin-row');
+        const doctorId = button.dataset.updateDoctor;
+        const fee = row.querySelector('[data-doctor-fee]').value;
+        const photoFile = row.querySelector('[data-doctor-photo]').files[0];
+        button.disabled = true;
+        doctorAdminMessage.textContent = '';
+        try {
+          let photoUrl = '';
+          if (photoFile) {
+            if (photoFile.size > 5 * 1024 * 1024) {
+              throw new Error('Choose a doctor photo no larger than 5 MB.');
+            }
+            const fileReader = new FileReader();
+            photoUrl = await new Promise((resolve, reject) => {
+              fileReader.onload = () => resolve(String(fileReader.result || ''));
+              fileReader.onerror = () => reject(new Error('Unable to read the selected doctor photo.'));
+              fileReader.readAsDataURL(photoFile);
+            });
+          }
+          await doctorApi('/api/doctors/manage', getAdminDoctorPayload('update', {
+            doctorId,
+            consultationFee: fee,
+            photoUrl
+          }));
+          await loadDoctorRoster();
+          await loadAppointmentDoctors();
+          doctorAdminMessage.textContent = 'Doctor fee and photo updated.';
+        } catch (error) {
+          doctorAdminMessage.textContent = error.message || 'Could not update the doctor details.';
+        } finally {
+          button.disabled = false;
+        }
+      });
+    });
+
+    doctorAdminList.querySelectorAll('[data-remove-doctor]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        if (!window.confirm('Remove this doctor from the hospital directory?')) {
+          return;
+        }
+        button.disabled = true;
+        doctorAdminMessage.textContent = '';
+        try {
+          await doctorApi('/api/doctors/manage', getAdminDoctorPayload('remove', {
+            doctorId: button.dataset.removeDoctor
+          }));
+          await loadDoctorRoster();
+          await loadAppointmentDoctors(appointmentDate?.value || getLocalDateString());
+          doctorAdminMessage.textContent = 'Doctor removed from the directory.';
+        } catch (error) {
+          button.disabled = false;
+          doctorAdminMessage.textContent = error.message || 'Could not remove the doctor.';
+        }
+      });
+    });
+  }
+
+  async function loadDoctorRoster() {
+    if (!doctorAvailabilityDate || !doctorRoster) {
+      return;
+    }
+    const date = doctorAvailabilityDate.value;
+    if (!date) {
+      return;
+    }
+    availableDoctorCount.textContent = 'Loading doctor availability...';
+    doctorRosterMessage.textContent = '';
+    try {
+      const data = await doctorApi(`/api/doctors?date=${encodeURIComponent(date)}`);
+      const doctors = JSON.parse(data.data);
+      availableDoctorCount.textContent = `${data.availableCount} doctor${data.availableCount === '1' ? '' : 's'} available on ${date}.`;
+      doctorRoster.innerHTML = doctors.map((doctor) => {
+        return `
+          <article class="doctor-card">
+            ${doctor.photoUrl ? `<img src="${escapeHtml(doctor.photoUrl)}" alt="${escapeHtml(doctor.name)} portrait">` : ''}
+            <h3>${escapeHtml(doctor.name)}</h3>
+            <p>${escapeHtml(doctor.specialty)}</p>
+            <p class="doctor-fee-line">${escapeHtml(formatCurrency(Number(doctor.fee || 0)))}</p>
+            <span class="doctor-availability-badge ${doctor.available === 'true' ? 'is-available' : 'is-unavailable'}">
+              ${doctor.available === 'true' ? 'Available' : 'Not available'}
+            </span>
+          </article>
+        `;
+      }).join('') || '<p class="empty-records">No doctors are currently listed.</p>';
+      renderDoctorManagement(doctors, date);
+    } catch (error) {
+      availableDoctorCount.textContent = 'Doctor availability could not be loaded.';
+      doctorRoster.innerHTML = '';
+      doctorRosterMessage.textContent = error.message || 'Unable to load the doctor directory.';
+      if (doctorAdminList) {
+        doctorAdminList.innerHTML = '';
+      }
+    }
+  }
+
+  if (appointmentDoctorSelect) {
+    appointmentDoctorSelect.addEventListener('change', updateAppointmentDoctorFee);
+    if (appointmentDate) {
+      appointmentDate.value = getLocalDateString();
+      appointmentDate.min = getLocalDateString();
+      appointmentDate.addEventListener('change', () => loadAppointmentDoctors(appointmentDate.value));
+    }
+    loadAppointmentDoctors();
+  }
+  if (doctorAvailabilityDate) {
+    doctorAvailabilityDate.value = getLocalDateString();
+    doctorAvailabilityDate.addEventListener('change', loadDoctorRoster);
+  }
+
+  if (doctorAdminPanel && savedUser?.role === 'admin') {
+    loadAdminAccounts();
+    loadPendingRegistrations();
+    loadStaffDoctorAccounts();
+  }
+
+  if (refreshPendingRegistrations) {
+    refreshPendingRegistrations.addEventListener('click', loadPendingRegistrations);
+  }
+
+  if (refreshStaffDoctorAccounts) {
+    refreshStaffDoctorAccounts.addEventListener('click', loadStaffDoctorAccounts);
+  }
+
+  if (addDoctorForm) {
+    addDoctorForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const formData = new FormData(addDoctorForm);
+      const name = String(formData.get('name') || '').trim();
+      const specialty = String(formData.get('specialty') || '').trim();
+      const consultationFee = String(formData.get('consultationFee') || '0');
+      const photoFile = formData.get('doctorPhoto');
+      doctorAdminMessage.textContent = '';
+      try {
+        if (!(photoFile instanceof File) || photoFile.size === 0) {
+          throw new Error('Choose a doctor photo from your computer before adding the doctor.');
+        }
+        if (!['image/png', 'image/jpeg', 'image/gif'].includes(photoFile.type)) {
+          throw new Error('Choose a PNG, JPEG, or GIF doctor photo.');
+        }
+        if (photoFile.size > 5 * 1024 * 1024) {
+          throw new Error('Choose a doctor photo no larger than 5 MB.');
+        }
+        const fileReader = new FileReader();
+        const resolvedPhotoUrl = await new Promise((resolve, reject) => {
+          fileReader.onload = () => resolve(String(fileReader.result || ''));
+          fileReader.onerror = () => reject(new Error('Unable to read the selected doctor photo.'));
+          fileReader.readAsDataURL(photoFile);
+        });
+        await doctorApi('/api/doctors/manage', getAdminDoctorPayload('add', {
+          name,
+          specialty,
+          consultationFee,
+          photoUrl: resolvedPhotoUrl,
+          date: doctorAvailabilityDate?.value || getLocalDateString()
+        }));
+        addDoctorForm.reset();
+        await loadDoctorRoster();
+        await loadAppointmentDoctors();
+        doctorAdminMessage.textContent = 'Doctor added to the directory.';
+      } catch (error) {
+        doctorAdminMessage.textContent = error.message || 'Could not add the doctor.';
+      }
+    });
+  }
+
+  if (addAdminForm) {
+    addAdminForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const formData = new FormData(addAdminForm);
+      const name = String(formData.get('name') || '').trim();
+      const email = String(formData.get('email') || '').trim();
+      const password = String(formData.get('password') || '');
+      addAdminMessage.textContent = '';
+      try {
+        const result = await doctorApi('/api/doctors/manage', getAdminDoctorPayload('create-admin', {
+          name,
+          email,
+          password
+        }));
+        addAdminForm.reset();
+        addAdminMessage.textContent = result.message || 'Administrator account created.';
+        await loadAdminAccounts();
+      } catch (error) {
+        addAdminMessage.textContent = error.message || 'Could not create the administrator account.';
+      }
+    });
+  }
+
+  if (heroContentForm) {
+    heroContentForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const values = new FormData(heroContentForm);
+      siteContentMessage.textContent = '';
+      try {
+        await saveSiteContent('save-hero', {
+          heading: String(values.get('heading') || '').trim(),
+          description: String(values.get('description') || '').trim(),
+          imageData: await readImageFile(values.get('image'), false)
+        });
+        heroContentForm.elements.image.value = '';
+      } catch (error) {
+        siteContentMessage.textContent = error.message || 'Unable to save homepage content.';
+        siteContentMessage.className = 'form-status error';
+      }
+    });
+  }
+
+  if (paymentAccountForm) {
+    paymentAccountForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const values = new FormData(paymentAccountForm);
+      siteContentMessage.textContent = '';
+      try {
+        await saveSiteContent('save-payment-account', {
+          accountName: String(values.get('accountName') || '').trim(),
+          upiId: String(values.get('upiId') || '').trim(),
+          bankName: String(values.get('bankName') || '').trim(),
+          bankAccount: String(values.get('bankAccount') || '').trim(),
+          ifsc: String(values.get('ifsc') || '').trim().toUpperCase()
+        });
+      } catch (error) {
+        siteContentMessage.textContent = error.message || 'Unable to save hospital payment details.';
+        siteContentMessage.className = 'form-status error';
+      }
+    });
+  }
+
+  if (addSpecialtyForm) {
+    addSpecialtyForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const values = new FormData(addSpecialtyForm);
+      siteContentMessage.textContent = '';
+      try {
+        await saveSiteContent('add-specialty', {
+          title: String(values.get('title') || '').trim(),
+          description: String(values.get('description') || '').trim()
+        });
+        addSpecialtyForm.reset();
+      } catch (error) {
+        siteContentMessage.textContent = error.message || 'Unable to add speciality.';
+        siteContentMessage.className = 'form-status error';
+      }
+    });
+  }
+
+  if (specialtyContentList) {
+    specialtyContentList.addEventListener('click', async (event) => {
+      const button = event.target.closest('[data-delete-specialty]');
+      if (!button || !window.confirm('Delete this speciality from the public website?')) {
+        return;
+      }
+      siteContentMessage.textContent = '';
+      try {
+        await saveSiteContent('delete-specialty', { id: button.dataset.deleteSpecialty });
+      } catch (error) {
+        siteContentMessage.textContent = error.message || 'Unable to delete speciality.';
+        siteContentMessage.className = 'form-status error';
+      }
+    });
+  }
+
+  if (addNewsForm) {
+    addNewsForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const values = new FormData(addNewsForm);
+      siteContentMessage.textContent = '';
+      try {
+        await saveSiteContent('add-news', {
+          title: String(values.get('title') || '').trim(),
+          imageData: await readImageFile(values.get('image'), true)
+        });
+        addNewsForm.reset();
+      } catch (error) {
+        siteContentMessage.textContent = error.message || 'Unable to add news.';
+        siteContentMessage.className = 'form-status error';
+      }
+    });
+  }
+
+  if (newsContentList) {
+    newsContentList.addEventListener('submit', async (event) => {
+      const form = event.target.closest('form[data-news-content]');
+      if (!form) {
+        return;
+      }
+      event.preventDefault();
+      const values = new FormData(form);
+      siteContentMessage.textContent = '';
+      try {
+        await saveSiteContent('update-news', {
+          id: form.dataset.newsContent,
+          title: String(values.get('title') || '').trim(),
+          imageAlt: String(values.get('imageAlt') || '').trim(),
+          imageData: await readImageFile(values.get('image'), false)
+        });
+      } catch (error) {
+        siteContentMessage.textContent = error.message || 'Unable to save news.';
+        siteContentMessage.className = 'form-status error';
+      }
+    });
+    newsContentList.addEventListener('click', async (event) => {
+      const button = event.target.closest('[data-delete-news]');
+      if (!button || !window.confirm('Delete this news item from the public website?')) {
+        return;
+      }
+      siteContentMessage.textContent = '';
+      try {
+        await saveSiteContent('delete-news', { id: button.dataset.deleteNews });
+      } catch (error) {
+        siteContentMessage.textContent = error.message || 'Unable to delete news.';
+        siteContentMessage.className = 'form-status error';
+      }
+    });
+  }
+
+  loadSiteContent();
+  loadDoctorRoster();
+
+  function renderAppointments() {
+    if (!appointmentRecords || !recordsRole || !savedUser) {
+      return;
+    }
+
+    const roleName = roleNames[savedUser.role] || 'User';
+    const records = getVisibleAppointments(readAppointments(), savedUser.role);
+    recordsRole.textContent = `${roleName} view`;
+
+    if (savedUser.role === 'patient') {
+      appointmentRecords.innerHTML = '<div class="empty-records">Patients cannot view appointment records.</div>';
+      appointmentRecords.classList.remove('hidden');
+      return;
+    }
+
+    if (!records.length) {
+      appointmentRecords.innerHTML = '<div class="empty-records">No patient appointment data available for your role yet.</div>';
+      return;
+    }
+
+    appointmentRecords.innerHTML = records.map((record) => `
+      <div class="record-card">
+        <div class="record-top">
+          <h3>${escapeHtml(record.name)}</h3>
+        </div>
+        <div class="record-meta">
+          <span><strong>Email:</strong> ${escapeHtml(record.email)}</span>
+          <span><strong>Mobile:</strong> ${escapeHtml(record.mobile || 'Not provided')}</span>
+          <span><strong>Date:</strong> ${escapeHtml(record.date)} &nbsp; <strong>Time:</strong> ${escapeHtml(record.time)}</span>
+          <span><strong>Doctor:</strong> ${escapeHtml(record.doctorName || 'Not selected')}</span>
+          <span><strong>Consultation fee:</strong> ${escapeHtml(formatCurrency(record.doctorFee || 0))}</span>
+          <span><strong>Reason:</strong> ${escapeHtml(record.illness || 'Not provided')}</span>
+        </div>
+        <p class="record-message">${escapeHtml(record.message || 'No patient notes provided.')}</p>
+      </div>
+    `).join('');
+  }
+
+  if (toggleRecordsBtn && appointmentRecords) {
+    if (savedUser.role === 'patient') {
+      patientRecords.style.display = 'none';
+    }
+
+    toggleRecordsBtn.addEventListener('click', () => {
+      const isHidden = appointmentRecords.classList.contains('hidden');
+      if (isHidden) {
+        appointmentRecords.classList.remove('hidden');
+        toggleRecordsBtn.textContent = 'Hide Records';
+        renderAppointments();
+      } else {
+        appointmentRecords.classList.add('hidden');
+        toggleRecordsBtn.textContent = 'Show Records';
+      }
+    });
+  }
+
+  document.querySelectorAll('[data-target]').forEach((card) => {
+    const openTarget = () => {
+      const target = document.querySelector(card.dataset.target);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+
+    card.addEventListener('click', openTarget);
+    card.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openTarget();
+      }
+    });
+  });
+
+  if (searchToggle && searchBar) {
+    searchToggle.addEventListener('click', () => {
+      const isOpen = searchBar.classList.toggle('active');
+      searchBar.setAttribute('aria-expanded', String(isOpen));
+      if (isOpen && searchInput) {
+        searchInput.focus();
+      }
+    });
+  }
+
+  if (searchForm && searchInput) {
+    searchForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const query = searchInput.value.trim();
+      if (!query) {
+        searchInput.focus();
+        if (searchStatus) {
+          searchStatus.textContent = 'Please enter a search term.';
+        }
+        return;
+      }
+
+      const searchable = [...document.querySelectorAll('section[id], .special-box, .doctor-card, .news-card, .contact-box')];
+      const matches = searchable.filter((item) =>
+        item.textContent.toLowerCase().includes(query.toLowerCase())
+      );
+
+      if (searchStatus) {
+        searchStatus.textContent = matches.length
+          ? `Showing results for "${query}".`
+          : `No results found for "${query}".`;
+      }
+
+      if (matches.length) {
+        const target = matches[0].closest('section') || matches[0];
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  }
+
+  if (appointmentForm) {
+    const appointmentDate = appointmentForm.querySelector('input[name="date"]');
+    if (appointmentDate) {
+      const today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000)
+        .toISOString()
+        .slice(0, 10);
+      appointmentDate.min = today;
+    }
+
+    appointmentForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const formData = new FormData(appointmentForm);
+      const name = String(formData.get('name') || '').trim();
+      const email = String(formData.get('email') || '').trim();
+      const mobile = String(formData.get('mobile') || '').trim();
+      const date = String(formData.get('date') || '').trim();
+      const time = String(formData.get('time') || '').trim();
+      const message = String(formData.get('message') || '').trim();
+
+      if (!name || !email || !mobile || !date || !time) {
+        if (appointmentStatus) {
+          appointmentStatus.textContent = 'Please fill in all appointment fields.';
+        }
+        return;
+      }
+
+      const doctorId = String(formData.get('doctorId') || '').trim();
+      const illness = String(formData.get('illness') || '').trim();
+      const doctor = appointmentDoctors.find((entry) => entry.id === doctorId);
+      if (!doctor) {
+        if (appointmentStatus) {
+          appointmentStatus.textContent = 'Please choose an available doctor before booking the appointment.';
+          appointmentStatus.className = 'form-status error';
+        }
+        return;
+      }
+
+      const submitButton = appointmentForm.querySelector('button[type="submit"]');
+      submitButton.disabled = true;
+      if (appointmentStatus) {
+        appointmentStatus.textContent = '';
+        appointmentStatus.className = 'form-status';
+      }
+
+      try {
+        const result = await doctorApi('/api/appointments/create', {
+          name,
+          email,
+          mobile,
+          date,
+          time,
+          illness,
+          doctorId: doctor.id,
+          doctorName: doctor.name,
+          doctorFee: String(doctor.fee || 0),
+          message
+        });
+        const records = readAppointments();
+        records.push({
+          appointmentId: result.appointmentId,
+          name,
+          email,
+          mobile,
+          date,
+          time,
+          message,
+          illness,
+          doctorId: doctor.id,
+          doctorName: doctor.name,
+          doctorFee: doctor.fee || 0,
+          role: 'patient',
+          source: 'patient-appointment',
+          status: 'requested',
+          createdAt: new Date().toISOString()
+        });
+        writeAppointments(records);
+        if (appointmentStatus) {
+          appointmentStatus.textContent = `Thank you, ${name}! Your appointment request for ${date} at ${time} has been received. Payment options will be emailed after the hospital approves it.`;
+        }
+        renderAppointments();
+        appointmentForm.reset();
+        if (managementDashboard && !managementDashboard.hidden) {
+          loadManagementDashboard();
+        }
+        window.onbeforeunload = null;
+      } catch (error) {
+        if (appointmentStatus) {
+          appointmentStatus.textContent = error.message || 'Unable to send your appointment request.';
+          appointmentStatus.className = 'form-status error';
+        }
+      } finally {
+        submitButton.disabled = false;
+      }
+    });
+  }
+
+  const learnMoreBtn = document.getElementById('learnMoreBtn');
+  const aboutDetails = document.getElementById('aboutDetails');
+
+  if (learnMoreBtn && aboutDetails) {
+    learnMoreBtn.addEventListener('click', (event) => {
+      event.preventDefault();
+      const isOpen = aboutDetails.classList.toggle('open');
+      learnMoreBtn.setAttribute('aria-expanded', String(isOpen));
+      learnMoreBtn.textContent = isOpen ? 'Hide Details ←' : 'Learn More →';
+      document.getElementById('about').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  renderAppointments();
+  window.onbeforeunload = null;
+</script>
+
+<section id="contact" class="message-panel">
+  <div class="message-panel-inner">
+    <div class="message-copy">
+      <h2>Call us or Send us a message</h2>
+
+      <a href="https://wa.me/917525976888?text=Hello%20The%20Sarayu%20Hospital%2C%20I%20need%20assistance." class="message-btn" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>SEND CHAT</span>
+      </a>
+
+      <div class="follow-us">
+        <h3>Follow Us</h3>
+        <div class="social-row">
+          <a href="https://youtube.com" class="social-icon youtube" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://linkedin.com" class="social-icon linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.facebook.com/thesarayuhospital?mibextid=rS40aB7S9Ucbxw6v" class="social-icon facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/thesarayuhospital?stkn=eW5hbWtwc2xhcWI1" class="social-icon instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-mail">
+        <h3>Call &amp; Mail Us</h3>
+        <p>+91 7525976888, 6393221298</p>
+        <a href="mailto:thesarayuhospital@gmail.com">thesarayuhospital@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="floating-actions">
+      <a href="mailto:thesarayuhospital@gmail.com" class="floating-btn mail" aria-label="Mail us">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+      <a href="https://wa.me/917525976888?text=Hello%20The%20Sarayu%20Hospital%2C%20I%20need%20assistance." class="floating-btn whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp chat">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+  </div>
+  <div class="hospital-map">
+    <div class="hospital-map-heading">
+      <div>
+        <h3>Find The Sarayu Hospital</h3>
+        <p>Dharmupur, Ram Janki Marg, Dubauliya Bazar, Basti</p>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Sarayu+Hospital%2C+Dharmupur%2C+Ram+Janki+Marg%2C+Dubauliya+Bazar%2C+Basti" target="_blank" rel="noopener noreferrer">
+        Get directions <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+      </a>
+    </div>
+    <iframe
+      title="Google Maps location for The Sarayu Hospital in Basti"
+      src="https://maps.google.com/maps?q=The%20Sarayu%20Hospital%2C%20Dharmupur%2C%20Ram%20Janki%20Marg%2C%20Dubauliya%20Bazar%2C%20Basti&amp;output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<footer>
+<h2>THE SARAYU HOSPITAL</h2>
+<p>© 2026 Medical The Sarayu Hospital. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

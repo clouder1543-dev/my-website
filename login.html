@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Login</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #eaf3ff 0%, #dfe9ff 100%);
+      font-family: Arial, sans-serif;
+      color: #1f2c7a;
+    }
+
+    .login-box {
+      width: min(540px, 92vw);
+      background: white;
+      border-radius: 28px;
+      box-shadow: 0 18px 45px rgba(31, 44, 122, 0.15);
+      padding: 32px 28px;
+    }
+
+    .brand {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .brand img {
+      display: block;
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      margin: 0 auto 12px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(28px, 5vw, 36px);
+      color: #1f2c7a;
+    }
+
+    .brand p {
+      margin: 8px 0 0;
+      color: #5d6b9d;
+      letter-spacing: 1px;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .tab-btn {
+      border: 1px solid #d6dfff;
+      background: #f6f8ff;
+      color: #1f2c7a;
+      padding: 12px 10px;
+      border-radius: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: #1f2c7a;
+      color: white;
+      border-color: #1f2c7a;
+    }
+
+    .auth-links {
+      display: grid;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .role-field {
+      margin-bottom: 18px;
+    }
+
+    .role-label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+      color: #2d3d7a;
+      font-weight: 700;
+    }
+
+    .role-select {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1px solid #cfe0ff;
+      border-radius: 12px;
+      background: #f6f8ff;
+      color: #1f2c7a;
+      font-size: 15px;
+      font-weight: 600;
+      outline: none;
+    }
+
+    .role-select:focus {
+      border-color: #1f2c7a;
+      box-shadow: 0 0 0 3px rgba(31, 44, 122, 0.12);
+    }
+
+    .form-panel {
+      display: none;
+      gap: 16px;
+    }
+
+    .form-panel.active {
+      display: grid;
+    }
+
+    label {
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+      color: #2d3d7a;
+      font-weight: 600;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1px solid #cfe0ff;
+      border-radius: 12px;
+      font-size: 15px;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #1f2c7a;
+      box-shadow: 0 0 0 3px rgba(31, 44, 122, 0.12);
+    }
+
+    button[type="submit"] {
+      border: none;
+      background: linear-gradient(135deg, #1f2c7a, #2d5ef7);
+      color: white;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      border-radius: 12px;
+      padding: 14px 18px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .helper-text {
+      text-align: center;
+      color: #5d6b9d;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .switch-link {
+      text-align: center;
+      margin-top: 8px;
+      font-size: 13px;
+      color: #2d5ef7;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .error,
+    .success {
+      min-height: 20px;
+      margin: 0;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .error { color: #d32f2f; }
+    .success { color: #1e8e3e; }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <div class="brand">
+      <img src="logo.jpeg" alt="The Sarayu Hospital logo" />
+      <h1>THE SARAYU HOSPITAL</h1>
+      <p>Hospital Access Portal</p>
+    </div>
+
+    <div class="role-field">
+      <label class="role-label" for="roleSelect">Select Role</label>
+      <select id="roleSelect" class="role-select" aria-label="Select role">
+        <option value="admin">Admin</option>
+        <option value="staff">Staff</option>
+        <option value="doctor">Doctor</option>
+        <option value="patient">Patient</option>
+      </select>
+    </div>
+
+    <form id="loginForm" class="form-panel active">
+      <label>
+        Email
+        <input type="email" id="loginEmail" placeholder="Enter your email" required />
+      </label>
+
+      <label>
+        Password
+        <input type="password" id="loginPassword" placeholder="Enter password" required />
+      </label>
+
+      <button type="submit">Login</button>
+      <div class="auth-links">
+        <div class="switch-link" data-target="forgot">Forgot password?</div>
+        <div class="switch-link" data-target="register">Register</div>
+      </div>
+      <p id="loginMessage" class="error" aria-live="polite"></p>
+    </form>
+
+    <form id="registerForm" class="form-panel">
+      <label>
+        Full Name
+        <input type="text" id="registerName" placeholder="Your full name" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="registerEmail" placeholder="Your email" required />
+      </label>
+
+      <label>
+        Create Password
+        <input type="password" id="registerPassword" placeholder="Create a password" required />
+      </label>
+
+      <label>
+        Confirm Password
+        <input type="password" id="registerConfirmPassword" placeholder="Confirm password" required />
+      </label>
+
+      <button type="submit">Create Account</button>
+      <div class="switch-link" data-target="login">Already have an account? Login</div>
+      <p id="registerMessage" class="error" aria-live="polite"></p>
+    </form>
+
+    <form id="forgotForm" class="form-panel">
+      <label>
+        Full Name
+        <input type="text" id="forgotName" placeholder="Your full name" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" id="forgotEmail" placeholder="Your email" required />
+      </label>
+
+      <div class="auth-links">
+        <button type="button" id="sendOtpBtn" class="tab-btn" style="width:100%;">Send OTP</button>
+      </div>
+
+      <label>
+        OTP Verification
+        <input type="text" id="forgotOtp" placeholder="Enter 6-digit OTP" maxlength="6" inputmode="numeric" />
+      </label>
+
+      <label>
+        New Password
+        <input type="password" id="forgotPassword" placeholder="New password" required />
+      </label>
+
+      <label>
+        Confirm New Password
+        <input type="password" id="forgotConfirmPassword" placeholder="Confirm new password" required />
+      </label>
+
+      <button type="submit">Verify & Reset Password</button>
+      <div class="switch-link" data-target="register">Register</div>
+      <div class="switch-link" data-target="login">Back to login</div>
+      <p id="forgotMessage" class="error" aria-live="polite"></p>
+    </form>
+
+    <p class="helper-text">Employees can create their own password and reset it if forgotten.</p>
+  </div>
+
+  <script>
+    const API_BASE_URL = 'http://localhost:8081';
+    const roleSelect = document.getElementById('roleSelect');
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const forms = {
+      login: document.getElementById('loginForm'),
+      register: document.getElementById('registerForm'),
+      forgot: document.getElementById('forgotForm')
+    };
+
+    const messages = {
+      login: document.getElementById('loginMessage'),
+      register: document.getElementById('registerMessage'),
+      forgot: document.getElementById('forgotMessage')
+    };
+
+    let selectedRole = roleSelect.value;
+
+    roleSelect.addEventListener('change', (event) => {
+      selectedRole = event.target.value;
+      if (selectedRole === 'patient') {
+        localStorage.setItem('hospitalUser', JSON.stringify({
+          role: 'patient',
+          name: 'Patient Visitor',
+          email: 'patient@guest.com'
+        }));
+        window.location.href = 'home.html';
+      }
+    });
+
+    async function callApi(endpoint, payload) {
+      let response;
+      try {
+        response = await fetch(`${API_BASE_URL}${endpoint}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+      } catch (error) {
+        throw new Error('Cannot connect to the hospital server. Start it with run_backend.bat and try again.');
+      }
+      const data = await response.json();
+      if (!response.ok || String(data.success).toLowerCase() === 'false') {
+        throw new Error(data.message || 'The request could not be completed.');
+      }
+      return data;
+    }
+
+    function clearMessages() {
+      Object.values(messages).forEach((msg) => {
+        msg.textContent = '';
+        msg.className = 'error';
+      });
+    }
+
+    function setActiveTab(tabName) {
+      clearMessages();
+      Object.entries(forms).forEach(([key, form]) => {
+        form.classList.toggle('active', key === tabName);
+      });
+      tabButtons.forEach((button) => {
+        button.classList.toggle('active', button.dataset.tab === tabName);
+      });
+    }
+
+    tabButtons.forEach((button) => {
+      button.addEventListener('click', () => setActiveTab(button.dataset.tab));
+    });
+
+    document.querySelectorAll('.switch-link').forEach((link) => {
+      link.addEventListener('click', () => setActiveTab(link.dataset.target));
+    });
+
+    forms.login.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const email = document.getElementById('loginEmail').value.trim();
+      const password = document.getElementById('loginPassword').value;
+      messages.login.textContent = '';
+      try {
+        const user = await callApi('/api/login', { userId: email, password, role: selectedRole });
+        localStorage.setItem('hospitalUser', JSON.stringify({
+          userId: user.userId,
+          role: user.role,
+          name: user.name,
+          email: user.email,
+          sessionToken: user.sessionToken
+        }));
+        window.location.href = 'home.html';
+      } catch (error) {
+        messages.login.textContent = error.message || 'Unable to log in right now.';
+        messages.login.className = 'error';
+      }
+    });
+
+    forms.register.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const name = document.getElementById('registerName').value.trim();
+      const email = document.getElementById('registerEmail').value.trim();
+      const password = document.getElementById('registerPassword').value;
+      const confirmPassword = document.getElementById('registerConfirmPassword').value;
+
+      if (selectedRole === 'admin') {
+        messages.register.textContent = 'Admin accounts can only be created by a signed-in administrator.';
+        messages.register.className = 'error';
+        return;
+      }
+
+      if (!name || !email || !password) {
+        messages.register.textContent = 'Please fill in all fields.';
+        messages.register.className = 'error';
+        return;
+      }
+
+      if (password.length < 6) {
+        messages.register.textContent = 'Password must be at least 6 characters.';
+        messages.register.className = 'error';
+        return;
+      }
+
+      if (password !== confirmPassword) {
+        messages.register.textContent = 'Passwords do not match.';
+        messages.register.className = 'error';
+        return;
+      }
+
+      messages.register.textContent = '';
+      try {
+        await callApi('/api/register', {
+          userId: email,
+          name,
+          email,
+          phone: '',
+          password,
+          role: selectedRole
+        });
+        messages.register.textContent = 'Account created successfully. You can now log in.';
+        messages.register.className = 'success';
+        forms.register.reset();
+      } catch (error) {
+        messages.register.textContent = error.message || 'Unable to create the account right now.';
+        messages.register.className = 'error';
+      }
+    });
+
+    function setForgotMessage(message, type = 'error') {
+      messages.forgot.textContent = message;
+      messages.forgot.className = type;
+    }
+
+    function getStoredOtp() {
+      try {
+        return JSON.parse(localStorage.getItem('hospitalForgotOtp') || 'null');
+      } catch {
+        return null;
+      }
+    }
+
+    function setStoredOtp(payload) {
+      localStorage.setItem('hospitalForgotOtp', JSON.stringify(payload));
+    }
+
+    function clearStoredOtp() {
+      localStorage.removeItem('hospitalForgotOtp');
+    }
+
+    document.getElementById('sendOtpBtn').addEventListener('click', async () => {
+      const name = document.getElementById('forgotName').value.trim();
+      const email = document.getElementById('forgotEmail').value.trim();
+
+      if (!name || !email) {
+        setForgotMessage('Please enter your full name and email first.', 'error');
+        return;
+      }
+
+      try {
+        const data = await callApi('/api/forgot-password', { name, email, role: selectedRole });
+        setStoredOtp({
+          userId: data.userId || email,
+          email: (data.email || email).toLowerCase(),
+          phone: data.phone || '',
+          role: selectedRole,
+          name: name.toLowerCase(),
+          otp: data.otp,
+          expiresAt: Date.now() + 5 * 60 * 1000
+        });
+        setForgotMessage(data.message || 'OTP sent successfully. Check the code and enter it below.', 'success');
+        document.getElementById('forgotOtp').focus();
+      } catch (error) {
+        setForgotMessage(error.message || 'Unable to send an OTP right now.', 'error');
+      }
+    });
+
+    forms.forgot.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const name = document.getElementById('forgotName').value.trim();
+      const email = document.getElementById('forgotEmail').value.trim();
+      const otp = document.getElementById('forgotOtp').value.trim();
+      const password = document.getElementById('forgotPassword').value;
+      const confirmPassword = document.getElementById('forgotConfirmPassword').value;
+
+      if (!name || !email || !otp || !password) {
+        setForgotMessage('Please complete all fields and enter the OTP.', 'error');
+        return;
+      }
+
+      const otpDetails = getStoredOtp();
+      const now = Date.now();
+
+      if (!otpDetails || otpDetails.expiresAt < now) {
+        clearStoredOtp();
+        setForgotMessage('Your OTP has expired. Please request a new one.', 'error');
+        return;
+      }
+
+      if (
+        otpDetails.email !== email.toLowerCase() ||
+        otpDetails.role !== selectedRole ||
+        otpDetails.name !== name.toLowerCase() ||
+        otpDetails.otp !== otp
+      ) {
+        setForgotMessage('Invalid OTP for this account. Please request a new one.', 'error');
+        return;
+      }
+
+      if (password.length < 6) {
+        setForgotMessage('New password must be at least 6 characters.', 'error');
+        return;
+      }
+
+      if (password !== confirmPassword) {
+        setForgotMessage('Passwords do not match.', 'error');
+        return;
+      }
+
+      try {
+        await callApi('/api/reset-password', {
+          userId: otpDetails.userId || '',
+          name,
+          phone: '',
+          email,
+          role: selectedRole,
+          otp,
+          password
+        });
+        clearStoredOtp();
+        setForgotMessage('Password reset successfully. You can now log in.', 'success');
+        forms.forgot.reset();
+      } catch (error) {
+        setForgotMessage(error.message || 'Unable to reset the password right now.', 'error');
+      }
+    });
+  </script>
+</body>
+</html>
